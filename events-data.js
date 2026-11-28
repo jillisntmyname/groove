@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-11-27T19:16:42.434Z",
+  "lastUpdated": "2026-11-28T17:52:48.186Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -3313,6 +3313,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/gaffigan-2026/"
     },
     {
+      "id": "benchmark-2026-12-28-wwe-raw-038-wwe-smackdow",
+      "title": "WWE RAW &#038; WWE Smackdown",
+      "venueId": "benchmark",
+      "date": "2026-12-28",
+      "time": "6:30 PM",
+      "stage": "Benchmark International Arena",
+      "description": "&lt;p&gt;SEE ALL YOUR FAVORITE SUPERSTARS INCLUDING SETH ‘FREAKIN’ ROLLINS THE BLOODLINE LA KNIGHT OBA FEMI BRON BREAKKER THE JUDGEMENT DAY THE AMERICAN NIGHTMARE CODY RHODES CM PUNK TRICK WILLIAMS GUNTHER JADE CARGILL TIFFANY STRATTON …AND MANY MORE! &nbsp; Lineup is subject to change.&lt;/p&gt;\\n",
+      "url": "https://www.benchmarkintlarena.com/event/wwe-2026/"
+    },
+    {
       "id": "fergs-2026-12-29",
       "title": "Sevendust",
       "venueId": "fergs",
@@ -3421,6 +3431,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Music Hall",
       "description": "Horn-driven punk/ska-rock night featuring Keep Flying and The Jukebox Romantics.",
       "url": "https://www.newworldtampa.com/events"
+    },
+    {
+      "id": "orpheum-2027-01-08-916543",
+      "title": "Oddities Bingo",
+      "venueId": "orpheum",
+      "date": "2027-01-08",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/oddities-bingo-tickets-2005242916543?aff=odwdwdspacecraft"
     },
     {
       "id": "orpheum-2027-01-09",
