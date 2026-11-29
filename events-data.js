@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-11-28T17:52:48.186Z",
+  "lastUpdated": "2026-11-29T18:25:24.343Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -2823,6 +2823,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.newworldtampa.com/events/fil-pate-loops-69a44fbe"
     },
     {
+      "id": "yuengling-2026-12-10-south-florida-men-8217-s",
+      "title": "South Florida Men's Basketball vs. Jacksonville",
+      "venueId": "yuengling",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-jacksonville/"
+    },
+    {
       "id": "orpheum-2026-12-11",
       "title": "Flamingosis – Bright Moments 10-Year Anniversary Tour",
       "venueId": "orpheum",
@@ -3343,6 +3353,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.newworldtampa.com/events/off-the-dome-hip-hop-dj-and-open-mic-aba2185f"
     },
     {
+      "id": "benchmark-2026-12-30-tampa-bay-lightning-vs-n",
+      "title": "Tampa Bay Lightning vs. Nashville Predators",
+      "venueId": "benchmark",
+      "date": "2026-12-30",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-nashville-predators-2/"
+    },
+    {
       "id": "hardrock-2026-12-31",
       "title": "New Year's Eve Celebration feat. Two Friends",
       "venueId": "hardrock",
@@ -3471,6 +3491,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Music Hall ($20 Vivenu) & Biergarten (Free)",
       "description": "Free acoustic set by Johnnie D. in the Biergarten (5–7 PM) + 6-band punk fest in the Music Hall featuring Dead Bars, Five Hundred Bucks, Tides, The Slow Death, Panthro UK United 13, and Too Many Daves.",
       "url": "https://www.newworldtampa.com/events/dead-bars-five-hundred-bucks-tides-the-slow-death-panthro-uk-united-13-and-too-many-daves"
+    },
+    {
+      "id": "orpheum-2027-01-09-398674",
+      "title": "Cozy Has Been Re Scheduled",
+      "venueId": "orpheum",
+      "date": "2027-01-09",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/cozy-has-been-re-scheduled-tickets-1992573398674?aff=odwdwdspacecraft"
     },
     {
       "id": "orpheum-2027-01-10",
