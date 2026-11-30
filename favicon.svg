@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#1e2540" />
+      <stop offset="68%" stop-color="#111626" />
+      <stop offset="100%" stop-color="#0b0e17" />
+    </radialGradient>
+    <radialGradient id="flameGlow" cx="50%" cy="56%" r="36%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.42" />
+      <stop offset="60%" stop-color="#ea580c" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="outerFlame" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="32%" stop-color="#fb923c" />
+      <stop offset="70%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+    <linearGradient id="innerFlame" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3" />
+      <stop offset="55%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Circular dark backdrop matching app theme -->
+  <circle cx="256" cy="256" r="256" fill="url(#bgGrad)" />
+  <circle cx="256" cy="256" r="246" fill="none" stroke="#f97316" stroke-opacity="0.28" stroke-width="6" />
+
+  <!-- Subtle warm glow behind the flame -->
+  <circle cx="256" cy="276" r="180" fill="url(#flameGlow)" />
+
+  <!-- Outer flame silhouette (centered within circular safe zone) -->
+  <path
+    d="M262 96
+       C262 96, 314 148, 316 202
+       C317 224, 308 242, 308 242
+       C322 232, 336 212, 338 188
+       C362 216, 374 252, 374 290
+       C374 358, 321 412, 256 412
+       C191 412, 138 358, 138 290
+       C138 232, 174 188, 212 152
+       C238 128, 256 112, 262 96 Z"
+    fill="url(#outerFlame)"
+  />
+
+  <!-- Inner luminous flame core -->
+  <path
+    d="M256 226
+       C256 226, 294 264, 298 308
+       C302 350, 282 384, 256 384
+       C230 384, 210 350, 214 308
+       C218 264, 256 226, 256 226 Z"
+    fill="url(#innerFlame)"
+  />
+</svg>
