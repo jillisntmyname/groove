@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-11-29T18:25:24.343Z",
+  "lastUpdated": "2026-11-30T23:00:54.011Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -3391,6 +3391,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Cage Brewing (St. Pete)",
       "description": "New Year's Eve jam concert starring guitar virtuoso Stanley Jordan with Gent Treadly and Dead Set Florida.",
       "url": "https://www.cltampa.com/music/"
+    },
+    {
+      "id": "benchmark-2026-12-31-tampa-bay-lightning-vs-m",
+      "title": "Tampa Bay Lightning vs. Montreal Canadiens",
+      "venueId": "benchmark",
+      "date": "2026-12-31",
+      "time": "2:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-montreal-canadiens/"
     },
     {
       "id": "newworld-2027-01-01",
