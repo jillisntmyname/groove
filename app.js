@@ -24,8 +24,11 @@
 
   const originalVenueChips = document.getElementById('originalVenueChips');
   const expandedVenueChips = document.getElementById('expandedVenueChips');
+  const comedyVenueChips = document.getElementById('comedyVenueChips');
   const aggregatorLinks = document.getElementById('aggregatorLinks');
   const selectAllVenuesBtn = document.getElementById('selectAllVenuesBtn');
+  const selectComedyVenuesBtn = document.getElementById('selectComedyVenuesBtn');
+  const selectMusicVenuesBtn = document.getElementById('selectMusicVenuesBtn');
   const selectOriginalVenuesBtn = document.getElementById('selectOriginalVenuesBtn');
   const clearVenuesBtn = document.getElementById('clearVenuesBtn');
   const regionFilterBtns = document.querySelectorAll('.region-filter-btn');
@@ -172,12 +175,15 @@
     const monthPrefix = `${state.year}-${String(state.month + 1).padStart(2, '0')}-`;
     if (originalVenueChips) originalVenueChips.innerHTML = '';
     if (expandedVenueChips) expandedVenueChips.innerHTML = '';
+    if (comedyVenueChips) comedyVenueChips.innerHTML = '';
     if (activeVenueCountBadge) activeVenueCountBadge.textContent = state.activeVenues.size;
 
     DATA.venues.forEach(venue => {
       const chip = createVenueChipElement(venue, monthPrefix);
       if (venue.group === 'original' && originalVenueChips) {
         originalVenueChips.appendChild(chip);
+      } else if (venue.group === 'comedy' && comedyVenueChips) {
+        comedyVenueChips.appendChild(chip);
       } else if (expandedVenueChips) {
         expandedVenueChips.appendChild(chip);
       }
@@ -653,6 +659,12 @@
 
       if (mode === 'all') {
         DATA.venues.forEach(v => state.activeVenues.add(v.id));
+      } else if (mode === 'comedy') {
+        state.activeVenues.clear();
+        DATA.venues.filter(v => v.group === 'comedy').forEach(v => state.activeVenues.add(v.id));
+      } else if (mode === 'music') {
+        state.activeVenues.clear();
+        DATA.venues.filter(v => v.group !== 'comedy').forEach(v => state.activeVenues.add(v.id));
       } else if (mode === 'original') {
         state.activeVenues.clear();
         DATA.venues.filter(v => v.group === 'original').forEach(v => state.activeVenues.add(v.id));
@@ -677,6 +689,24 @@
     DATA.venues.forEach(v => state.activeVenues.add(v.id));
     renderAll();
   });
+
+  if (selectComedyVenuesBtn) {
+    selectComedyVenuesBtn.addEventListener('click', () => {
+      state.freeOnly = false;
+      state.activeVenues.clear();
+      DATA.venues.filter(v => v.group === 'comedy').forEach(v => state.activeVenues.add(v.id));
+      renderAll();
+    });
+  }
+
+  if (selectMusicVenuesBtn) {
+    selectMusicVenuesBtn.addEventListener('click', () => {
+      state.freeOnly = false;
+      state.activeVenues.clear();
+      DATA.venues.filter(v => v.group !== 'comedy').forEach(v => state.activeVenues.add(v.id));
+      renderAll();
+    });
+  }
 
   if (selectOriginalVenuesBtn) {
     selectOriginalVenuesBtn.addEventListener('click', () => {

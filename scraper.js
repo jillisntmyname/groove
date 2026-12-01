@@ -66,6 +66,7 @@ function extractJsonLdEvents(html, defaultVenue) {
         const isEvent =
           type === 'Event' ||
           type === 'MusicEvent' ||
+          type === 'ComedyEvent' ||
           type === 'TheaterEvent' ||
           type === 'Festival' ||
           (Array.isArray(type) && type.some(t => t.includes('Event')));
@@ -211,8 +212,17 @@ const ORPHEUM_TICKETING_FEEDS = [
   }
 ];
 
+const COMEDY_EXTRA_FEEDS = {
+  sidesplitters: [
+    {
+      name: 'Side Splitters PunchUp Live Calendar',
+      url: 'https://punchup.live/venue/sidesplitterscomedytampa'
+    }
+  ]
+};
+
 /**
- * Match an aggregator event's location name to one of our 19 Tampa Bay venue IDs
+ * Match an aggregator event's location name to one of our 30 Tampa Bay venue IDs
  */
 function matchVenueId(locationName, venues) {
   const loc = String(locationName || '').toLowerCase();
@@ -235,6 +245,17 @@ function matchVenueId(locationName, venues) {
     { id: 'tampatheatre', keywords: ['tampa theatre'] },
     { id: 'hardrock', keywords: ['hard rock'] },
     { id: 'brassmug', keywords: ['brass mug'] },
+    { id: 'funnybone', keywords: ['funny bone', 'tampa improv', 'centro ybor'] },
+    { id: 'sidesplitters', keywords: ['side splitters', 'sidesplitters'] },
+    { id: 'commodore', keywords: ['the commodore', 'commodore comedy'] },
+    { id: 'gimmick', keywords: ['the gimmick', 'gimmick comedy'] },
+    { id: 'tampacomedyclub', keywords: ['tampa comedy club', 'bay cannon'] },
+    { id: 'sunshinecity', keywords: ['sunshine city comedy'] },
+    { id: 'snappers', keywords: ['snappers grill', 'snappers comedy', 'snappers palm harbor'] },
+    { id: 'spitfire', keywords: ['spitfire comedy', 'spitfire theater'] },
+    { id: 'coastalcomedy', keywords: ['coastal comedy', 'coastal creative'] },
+    { id: 'stpetestandup', keywords: ['st. pete stand up', 'st pete stand up', 'pinellas ale works'] },
+    { id: 'clearwatercomedy', keywords: ['clearwater comedy club'] },
     {
       id: 'localbreweries',
       keywords: ['bayboro', 'cage brewing', '3 daughters', 'dunedin brewery', 'shuffle', 'oscura', 'motorworks']
@@ -306,6 +327,16 @@ async function runScraper() {
             `  [+] Extracted ${feedJsonLd.length + feedEb.length} event(s) from ${feed.name}`
           );
           events.push(...feedJsonLd, ...feedEb);
+        }
+      }
+    }
+    if (COMEDY_EXTRA_FEEDS[venue.id]) {
+      for (const feed of COMEDY_EXTRA_FEEDS[venue.id]) {
+        const feedHtml = await fetchHtml(feed.url, feed.name);
+        if (feedHtml) {
+          const feedJsonLd = extractJsonLdEvents(feedHtml, venue);
+          console.log(`  [+] Extracted ${feedJsonLd.length} event(s) from ${feed.name}`);
+          events.push(...feedJsonLd);
         }
       }
     }

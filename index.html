@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="manifest.json" />
-  <title>Tampa Bay Live Music & Venue Calendar</title>
+  <title>Tampa Bay Live Music & Comedy Calendar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -28,14 +28,14 @@
             <img src="favicon.svg" alt="" width="40" height="40" />
           </div>
           <div class="brand-text">
-            <h1>Tampa Bay Live Music</h1>
-            <p>19+ Venues • Tampa, Ybor, St. Pete & Clearwater</p>
+            <h1>Tampa Bay Live Music & Comedy</h1>
+            <p>30 Venues • Music & Comedy • Hillsborough & Pinellas</p>
           </div>
         </div>
 
         <!-- Mobile-only Quick Filter Drawer Button -->
         <button type="button" id="mobileFilterToggleBtn" class="btn btn-sm mobile-only-btn" aria-expanded="false">
-          🎛️ Venues <span id="activeVenueCountBadge" class="badge-pill">19</span>
+          🎛️ Venues <span id="activeVenueCountBadge" class="badge-pill">30</span>
         </button>
       </div>
 
@@ -68,11 +68,13 @@
       <!-- Mobile Quick Region Pills (Horizontal Scroll) -->
       <div class="mobile-quick-bar">
         <button type="button" data-quick="all" class="quick-pill active">All Venues</button>
+        <button type="button" data-quick="comedy" class="quick-pill">🎭 Comedy</button>
+        <button type="button" data-quick="music" class="quick-pill">🎵 Music</button>
         <button type="button" data-quick="original" class="quick-pill">★ My Original 8</button>
         <button type="button" data-quick="tampa" class="quick-pill">Tampa / Ybor</button>
         <button type="button" data-quick="st. pete" class="quick-pill">St. Pete</button>
         <button type="button" data-quick="clearwater" class="quick-pill">Clearwater</button>
-        <button type="button" data-quick="free" class="quick-pill">✨ Free Shows</button>
+        <button type="button" data-quick="free" class="quick-pill">✨ Free / Open Mic</button>
       </div>
     </div>
   </header>
@@ -85,7 +87,9 @@
           <span>🎛️ Filter Venues & Regions (Tap chip to toggle • Tap ↗ for official venue calendar)</span>
         </div>
         <div class="venue-filter-actions">
-          <button type="button" id="selectAllVenuesBtn" class="btn btn-sm">All 19 Venues</button>
+          <button type="button" id="selectAllVenuesBtn" class="btn btn-sm">All 30 Venues</button>
+          <button type="button" id="selectComedyVenuesBtn" class="btn btn-sm">🎭 Comedy Clubs (11)</button>
+          <button type="button" id="selectMusicVenuesBtn" class="btn btn-sm">🎵 Music Only (19)</button>
           <button type="button" id="selectOriginalVenuesBtn" class="btn btn-sm">My Original 8</button>
           <button type="button" data-region="Tampa" class="btn btn-sm region-filter-btn">Tampa & Ybor</button>
           <button type="button" data-region="St. Pete" class="btn btn-sm region-filter-btn">St. Pete</button>
@@ -99,6 +103,9 @@
 
       <div class="venue-section-label" style="margin-top: 0.9rem;">Expanded Tampa Bay Live Music Venues & Breweries (+11 More)</div>
       <div id="expandedVenueChips" class="venue-chips"></div>
+
+      <div class="venue-section-label" style="margin-top: 0.9rem;">🎭 Comedy Clubs & Theaters — Hillsborough & Pinellas (11)</div>
+      <div id="comedyVenueChips" class="venue-chips"></div>
 
       <!-- Regional Live Music Aggregators Bar -->
       <div class="aggregators-bar">

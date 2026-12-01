@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-11-30T23:00:54.011Z",
+  "lastUpdated": "2026-12-01T17:20:36.863Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -30,6 +30,11 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "name": "The Orpheum Official Eventbrite Box Office",
       "url": "https://www.eventbrite.com/o/the-orpheum-177101558255",
       "description": "Primary Eventbrite ticketing feed for The Orpheum Tampa"
+    },
+    {
+      "name": "Creative Loafing Tampa Bay Comedy Calendar",
+      "url": "https://community.cltampa.com/tampa/EventSearch?eventCategory=2182298",
+      "description": "Local stand-up, improv & comedy club listings across Hillsborough & Pinellas"
     }
   ],
   "venues": [
@@ -279,6 +284,149 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "bg": "rgba(45, 212, 191, 0.16)",
       "border": "rgba(45, 212, 191, 0.45)",
       "address": "Multiple Craft Breweries & Indie Stages Across Tampa Bay"
+    },
+    {
+      "id": "funnybone",
+      "name": "Tampa Funny Bone Comedy Club",
+      "shortName": "Tampa Funny Bone",
+      "city": "Ybor City",
+      "region": "Tampa / Ybor",
+      "group": "comedy",
+      "url": "https://tampa.funnybone.com/events/",
+      "color": "#ff6b6b",
+      "bg": "rgba(255, 107, 107, 0.16)",
+      "border": "rgba(255, 107, 107, 0.45)",
+      "address": "1600 E 8th Ave C-112, Tampa, FL 33605"
+    },
+    {
+      "id": "sidesplitters",
+      "name": "Side Splitters Comedy Club",
+      "shortName": "Side Splitters",
+      "city": "North Tampa",
+      "region": "Tampa",
+      "group": "comedy",
+      "url": "https://sidesplitterscomedy.com/",
+      "color": "#fb923c",
+      "bg": "rgba(251, 146, 60, 0.16)",
+      "border": "rgba(251, 146, 60, 0.45)",
+      "address": "12938 N Dale Mabry Hwy, Tampa, FL 33618"
+    },
+    {
+      "id": "commodore",
+      "name": "The Commodore Comedy Theater",
+      "shortName": "The Commodore",
+      "city": "Ybor City",
+      "region": "Tampa / Ybor",
+      "group": "comedy",
+      "url": "https://commodorecomedy.com/",
+      "color": "#facc15",
+      "bg": "rgba(250, 204, 21, 0.16)",
+      "border": "rgba(250, 204, 21, 0.45)",
+      "address": "811 E 7th Ave, Tampa, FL 33605"
+    },
+    {
+      "id": "gimmick",
+      "name": "The Gimmick Comedy House",
+      "shortName": "The Gimmick",
+      "city": "Ybor City",
+      "region": "Tampa / Ybor",
+      "group": "comedy",
+      "url": "https://www.eventbrite.com/d/fl--tampa/the-gimmick/",
+      "color": "#f472b6",
+      "bg": "rgba(244, 114, 182, 0.16)",
+      "border": "rgba(244, 114, 182, 0.45)",
+      "address": "E 6th Ave, Ybor City, Tampa, FL 33605"
+    },
+    {
+      "id": "tampacomedyclub",
+      "name": "Tampa Comedy Club",
+      "shortName": "Tampa Comedy Club",
+      "city": "Tampa",
+      "region": "Tampa",
+      "group": "comedy",
+      "url": "https://tampacomedyclub.com/",
+      "color": "#a78bfa",
+      "bg": "rgba(167, 139, 250, 0.16)",
+      "border": "rgba(167, 139, 250, 0.45)",
+      "address": "Tampa, FL (Bay Cannon Beer Co. & Pop-Up Venues)"
+    },
+    {
+      "id": "sunshinecity",
+      "name": "Sunshine City Comedy Club",
+      "shortName": "Sunshine City Comedy",
+      "city": "St. Pete Beach",
+      "region": "St. Pete / Pinellas",
+      "group": "comedy",
+      "url": "https://sunshinecitycomedyclub.com/",
+      "color": "#fbbf24",
+      "bg": "rgba(251, 191, 36, 0.16)",
+      "border": "rgba(251, 191, 36, 0.45)",
+      "address": "5501 Gulf Blvd, St. Pete Beach, FL 33706"
+    },
+    {
+      "id": "snappers",
+      "name": "Snappers Grill & Comedy Club",
+      "shortName": "Snappers Comedy",
+      "city": "Palm Harbor",
+      "region": "Clearwater / Pinellas",
+      "group": "comedy",
+      "url": "https://snappersgrill.com/",
+      "color": "#34d399",
+      "bg": "rgba(52, 211, 153, 0.16)",
+      "border": "rgba(52, 211, 153, 0.45)",
+      "address": "36657 US Hwy 19 N, Palm Harbor, FL 34684"
+    },
+    {
+      "id": "spitfire",
+      "name": "Spitfire Comedy House",
+      "shortName": "Spitfire Comedy",
+      "city": "St. Petersburg",
+      "region": "St. Pete / Pinellas",
+      "group": "comedy",
+      "url": "https://spitfirecomedy.com/",
+      "color": "#f87171",
+      "bg": "rgba(248, 113, 113, 0.16)",
+      "border": "rgba(248, 113, 113, 0.45)",
+      "address": "1920 1st Ave S, St. Petersburg, FL 33712"
+    },
+    {
+      "id": "coastalcomedy",
+      "name": "Coastal Comedy Night (Coastal Creative)",
+      "shortName": "Coastal Comedy Night",
+      "city": "St. Petersburg",
+      "region": "St. Pete / Pinellas",
+      "group": "comedy",
+      "url": "https://coastalcomedynight.com/",
+      "color": "#60a5fa",
+      "bg": "rgba(96, 165, 250, 0.16)",
+      "border": "rgba(96, 165, 250, 0.45)",
+      "address": "2201 1st Ave S, St. Petersburg, FL 33712"
+    },
+    {
+      "id": "stpetestandup",
+      "name": "St. Pete Stand Up",
+      "shortName": "St. Pete Stand Up",
+      "city": "St. Petersburg",
+      "region": "St. Pete / Pinellas",
+      "group": "comedy",
+      "url": "https://stpetestandup.com/",
+      "color": "#c084fc",
+      "bg": "rgba(192, 132, 252, 0.16)",
+      "border": "rgba(192, 132, 252, 0.45)",
+      "address": "Downtown St. Petersburg, FL (Pinellas Ale Works & Pop-Ups)"
+    },
+    {
+      "id": "clearwatercomedy",
+      "name": "Clearwater Comedy Club",
+      "shortName": "Clearwater Comedy",
+      "city": "Clearwater Beach",
+      "region": "Clearwater / Pinellas",
+      "group": "comedy",
+      "url": "https://clearwatercomedyclub.com/",
+      "color": "#22d3ee",
+      "bg": "rgba(34, 211, 238, 0.16)",
+      "border": "rgba(34, 211, 238, 0.45)",
+      "address": "Clearwater Beach, FL"
     }
   ],
   "events": [
@@ -2233,6 +2381,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/wild-n-out-2026/"
     },
     {
+      "id": "funnybone-2026-12-01-davide",
+      "title": "Davide De Pierro",
+      "venueId": "funnybone",
+      "date": "2026-12-01",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Live stand-up comedy at Tampa Funny Bone in Centro Ybor.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
       "id": "newworld-2026-12-02",
       "title": "Wax Monkey + Jacoozy",
       "venueId": "newworld",
@@ -2363,6 +2521,46 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-west-florida/"
     },
     {
+      "id": "funnybone-2026-12-03-ken-jones",
+      "title": "Laugh the Pain Away w/ Ken Jones & Rosecursy",
+      "venueId": "funnybone",
+      "date": "2026-12-03",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Special stand-up comedy night at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-03-jjcurry",
+      "title": "JJ Curry",
+      "venueId": "sidesplitters",
+      "date": "2026-12-03",
+      "time": "8:00 PM",
+      "stage": "Main Showroom",
+      "description": "Stand-up headliner JJ Curry at Side Splitters Tampa.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-03-sketch",
+      "title": "Sketch Writing & Performance Class Revue",
+      "venueId": "commodore",
+      "date": "2026-12-03",
+      "time": "8:30 PM",
+      "stage": "Main Theater",
+      "description": "Original live sketch comedy showcase at The Commodore.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "snappers-2026-12-03-russ",
+      "title": "Russ Nagel",
+      "venueId": "snappers",
+      "date": "2026-12-03",
+      "time": "8:00 PM",
+      "stage": "Comedy Room",
+      "description": "Stand-up comedy with Russ Nagel at Snappers Palm Harbor.",
+      "url": "https://www.snapperspalmharbor.com/"
+    },
+    {
       "id": "orpheum-2026-12-04",
       "title": "Kawaii Rave",
       "venueId": "orpheum",
@@ -2451,6 +2649,86 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
       "url": "https://fergssportsbar.com/event/trivia-night/2026-12-03/"
+    },
+    {
+      "id": "funnybone-2026-12-04-damon",
+      "title": "Damon Darling (Multiple Shows)",
+      "venueId": "funnybone",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "National touring headliner Damon Darling live in Ybor City.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-04-jjcurry",
+      "title": "JJ Curry (2 Shows)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-04",
+      "time": "8:00 PM",
+      "stage": "Main Showroom",
+      "description": "Friday night stand-up with JJ Curry (2 shows).",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-04-stripmas",
+      "title": "A Stripmas Carol",
+      "venueId": "commodore",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "Main Theater",
+      "description": "Holiday comedy special at The Commodore in Ybor City.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "gimmick-2026-12-04-dirty",
+      "title": "The Friday Night Dirty Show (BYOB)",
+      "venueId": "gimmick",
+      "date": "2026-12-04",
+      "time": "9:00 PM",
+      "stage": "Ybor Studio",
+      "description": "Unfiltered BYOB late-night stand-up showcase in Ybor City.",
+      "url": "https://www.eventbrite.com/o/the-gimmick-comedy-house-and-art-studio"
+    },
+    {
+      "id": "sunshinecity-2026-12-04-headliners",
+      "title": "Paul Farahvar & Leyla Ingalls",
+      "venueId": "sunshinecity",
+      "date": "2026-12-04",
+      "time": "8:30 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Weekend touring headliners Paul Farahvar and Kill Tony regular Leyla Ingalls.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "snappers-2026-12-04-russ",
+      "title": "Russ Nagel",
+      "venueId": "snappers",
+      "date": "2026-12-04",
+      "time": "8:00 PM",
+      "stage": "Comedy Room",
+      "description": "Friday night stand-up with Russ Nagel at Snappers.",
+      "url": "https://www.snapperspalmharbor.com/"
+    },
+    {
+      "id": "spitfire-2026-12-04-whoseline",
+      "title": "Whose Line St. Pete (Family-Friendly Improv)",
+      "venueId": "spitfire",
+      "date": "2026-12-04",
+      "time": "7:30 PM",
+      "stage": "Main Stage",
+      "description": "Interactive fast-paced improv games at Spitfire Comedy House.",
+      "url": "https://spitfirecomedy.com/"
+    },
+    {
+      "id": "clearwatercomedy-2026-12-04-dark",
+      "title": "The Dark & Dirty Comedy Show",
+      "venueId": "clearwatercomedy",
+      "date": "2026-12-04",
+      "time": "10:30 PM",
+      "stage": "Clearwater Beach",
+      "description": "Unfiltered late-night stand-up comedy on Clearwater Beach.",
+      "url": "https://clearwatercomedyclub.com/"
     },
     {
       "id": "orpheum-2026-12-05",
@@ -2613,6 +2891,76 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-morgan-st/"
     },
     {
+      "id": "funnybone-2026-12-05-corey",
+      "title": "Corey Holcomb Live (Multiple Shows)",
+      "venueId": "funnybone",
+      "date": "2026-12-05",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Corey Holcomb headlines Saturday night at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-05-crystal",
+      "title": "Crystal Marie Denha (2 Shows) + JJ Curry Late Show",
+      "venueId": "sidesplitters",
+      "date": "2026-12-05",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Crystal Marie Denha headlines early/mid shows followed by JJ Curry late.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-05-deviled",
+      "title": "Wet Hot Deviled Rumpus: A Deviled Eggs Hour Comedy Special",
+      "venueId": "commodore",
+      "date": "2026-12-05",
+      "time": "7:30 PM",
+      "stage": "Main Theater",
+      "description": "Alternative comedy & improv special at The Commodore.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "gimmick-2026-12-05-robbie",
+      "title": "Robbie \"The FIRE\" Bernstein LIVE (BYOB)",
+      "venueId": "gimmick",
+      "date": "2026-12-05",
+      "time": "8:00 PM",
+      "stage": "Ybor Studio",
+      "description": "Touring comic Robbie \"The FIRE\" Bernstein live at The Gimmick.",
+      "url": "https://www.eventbrite.com/o/the-gimmick-comedy-house-and-art-studio"
+    },
+    {
+      "id": "sunshinecity-2026-12-05-headliners",
+      "title": "Paul Farahvar & Leyla Ingalls",
+      "venueId": "sunshinecity",
+      "date": "2026-12-05",
+      "time": "8:30 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Saturday night stand-up headliners at Sunshine City Comedy Club.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "snappers-2026-12-05-hytner",
+      "title": "Steve Hytner & Russ Nagel",
+      "venueId": "snappers",
+      "date": "2026-12-05",
+      "time": "8:00 PM",
+      "stage": "Comedy Room",
+      "description": "Seinfeld's Kenny Bania (Steve Hytner) & Russ Nagel live in Palm Harbor.",
+      "url": "https://www.snapperspalmharbor.com/"
+    },
+    {
+      "id": "spitfire-2026-12-05-sat",
+      "title": "Whose Line Uncensored (7:30 PM) & Choose... The Musical! (9:00 PM)",
+      "venueId": "spitfire",
+      "date": "2026-12-05",
+      "time": "7:30 PM",
+      "stage": "Main Stage",
+      "description": "Flagship adult improv followed by a fully improvised Broadway musical.",
+      "url": "https://spitfirecomedy.com/"
+    },
+    {
       "id": "capitol-2026-12-06",
       "title": "Pure Prairie League",
       "venueId": "capitoltheatre",
@@ -2663,6 +3011,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/tyla-2026/"
     },
     {
+      "id": "funnybone-2026-12-06-dolly",
+      "title": "Dolly Parton Hard Candy Christmas Tribute Drag Brunch",
+      "venueId": "funnybone",
+      "date": "2026-12-06",
+      "time": "12:00 PM",
+      "stage": "Main Showroom",
+      "description": "Holiday tribute comedy & drag brunch at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-06-crystal",
+      "title": "Crystal Marie Denha & Joselito (Special Event)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-06",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Sunday evening comedy with Crystal Marie Denha and Joselito.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "clearwatercomedy-2026-12-06-sunset",
+      "title": "Sunset Sunday Comedy Showcase",
+      "venueId": "clearwatercomedy",
+      "date": "2026-12-06",
+      "time": "7:30 PM",
+      "stage": "Clearwater Beach",
+      "description": "Weekly Sunday stand-up showcase on Clearwater Beach.",
+      "url": "https://clearwatercomedyclub.com/"
+    },
+    {
       "id": "straz-2026-12-07",
       "title": "Formidable – The Aznavour Tribute",
       "venueId": "straz",
@@ -2681,6 +3059,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Yuengling Center",
       "description": "Live performance at Yuengling Center.",
       "url": "https://www.yuenglingcenter.com/event/silvestre-dangond-2026/"
+    },
+    {
+      "id": "sunshinecity-2026-12-07-mon",
+      "title": "Bob & Jake's Monday Comedy Show",
+      "venueId": "sunshinecity",
+      "date": "2026-12-07",
+      "time": "8:00 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Weekly Monday local stand-up showcase hosted by Jake Polin.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "fergs-2026-12-07-monday-night-football",
+      "title": "Monday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-07",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-07/"
     },
     {
       "id": "orpheum-2026-12-08",
@@ -2733,6 +3131,46 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-columbus-blue-jackets/"
     },
     {
+      "id": "gimmick-2026-12-08-openmic",
+      "title": "Tuesday 2-for-1 Open Mic Night (BYOB)",
+      "venueId": "gimmick",
+      "date": "2026-12-08",
+      "time": "8:00 PM",
+      "stage": "Ybor Studio",
+      "description": "Weekly indie stand-up open mic in Ybor City.",
+      "url": "https://www.eventbrite.com/o/the-gimmick-comedy-house-and-art-studio"
+    },
+    {
+      "id": "sunshinecity-2026-12-08-tue",
+      "title": "Tuesday Open Mic Night",
+      "venueId": "sunshinecity",
+      "date": "2026-12-08",
+      "time": "8:00 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Weekly Tuesday stand-up open mic in St. Pete Beach.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "stpetestandup-2026-12-08-velvet",
+      "title": "Tuesday Comedy Show at Velvet Coupe Wine Lounge",
+      "venueId": "stpetestandup",
+      "date": "2026-12-08",
+      "time": "8:00 PM",
+      "stage": "Velvet Coupe Wine Lounge",
+      "description": "St. Pete Stand Up Comedy Club Tuesday night showcase.",
+      "url": "https://stpetestandup.com/"
+    },
+    {
+      "id": "fergs-2026-12-08-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-08",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-07/"
+    },
+    {
       "id": "orpheum-2026-12-09",
       "title": "Summer Hoop ('Self Disrespect' EP Release Show)",
       "venueId": "orpheum",
@@ -2771,6 +3209,56 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite)",
       "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
       "url": "https://www.eventbrite.com/e/summer-hoop-tickets-2001142447931?aff=odwdwdspacecraft"
+    },
+    {
+      "id": "sidesplitters-2026-12-09-flman",
+      "title": "Florida Man Comedy Tournament (Final)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-09",
+      "time": "8:00 PM",
+      "stage": "Main Showroom",
+      "description": "Championship final of the Florida Man Comedy Tournament.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "sunshinecity-2026-12-09-wed",
+      "title": "Stand Up Confidential Showcase",
+      "venueId": "sunshinecity",
+      "date": "2026-12-09",
+      "time": "8:00 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Mid-week unfiltered showcase of rising stars and seasoned comics.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "snappers-2026-12-09-dibuono",
+      "title": "Bob DiBuono",
+      "venueId": "snappers",
+      "date": "2026-12-09",
+      "time": "8:00 PM",
+      "stage": "Comedy Room",
+      "description": "High-energy stand-up & impressions with Bob DiBuono.",
+      "url": "https://www.snapperspalmharbor.com/"
+    },
+    {
+      "id": "spitfire-2026-12-09-runaway",
+      "title": "Runaway Train Improv",
+      "venueId": "spitfire",
+      "date": "2026-12-09",
+      "time": "8:00 PM",
+      "stage": "Main Stage",
+      "description": "Wild Wednesday fast-paced team improv at Spitfire.",
+      "url": "https://spitfirecomedy.com/"
+    },
+    {
+      "id": "fergs-2026-12-09-crownz-trio",
+      "title": "Crownz Trio",
+      "venueId": "fergs",
+      "date": "2026-12-09",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/crownz-trio-2/"
     },
     {
       "id": "orpheum-2026-12-10",
@@ -2831,6 +3319,96 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Yuengling Center",
       "description": "Live performance at Yuengling Center.",
       "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-jacksonville/"
+    },
+    {
+      "id": "funnybone-2026-12-10-martin",
+      "title": "Martin Amini",
+      "venueId": "funnybone",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Touring stand-up comedian Martin Amini live at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "funnybone-2026-12-10-micnite",
+      "title": "Thursday Mic Nite (Open Mic)",
+      "venueId": "funnybone",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "stage": "Bar Stage",
+      "description": "Weekly Thursday open mic comedy night on the bar stage.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-10-robustiano",
+      "title": "Anthony Robustiano",
+      "venueId": "sidesplitters",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "stage": "Main Showroom",
+      "description": "Thursday night stand-up with Anthony Robustiano.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-10-sketch",
+      "title": "Sketch Writing & Performance Class Revue",
+      "venueId": "commodore",
+      "date": "2026-12-10",
+      "time": "8:30 PM",
+      "stage": "Main Theater",
+      "description": "Original live sketch comedy showcase at The Commodore.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "sunshinecity-2026-12-10-thu",
+      "title": "Sunshine City All Stars",
+      "venueId": "sunshinecity",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Tampa Bay All Stars showcase with surprise drop-ins.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "snappers-2026-12-10-dibuono",
+      "title": "Bob DiBuono",
+      "venueId": "snappers",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "stage": "Comedy Room",
+      "description": "Bob DiBuono returns for Thursday night comedy at Snappers.",
+      "url": "https://www.snapperspalmharbor.com/"
+    },
+    {
+      "id": "fergs-2026-12-10-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-09/"
+    },
+    {
+      "id": "fergs-2026-12-10-micro-wrestling",
+      "title": "Micro Wrestling",
+      "venueId": "fergs",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/micro-wrestling-11-fergs-pavilion-tickets/14259834&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/micro-wrestling-5/"
+    },
+    {
+      "id": "fergs-2026-12-10-thursday-night-football",
+      "title": "Thursday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-10",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/thursday-night-football/2026-12-10/"
     },
     {
       "id": "orpheum-2026-12-11",
@@ -2921,6 +3499,86 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-boston-bruins/"
+    },
+    {
+      "id": "funnybone-2026-12-11-martin",
+      "title": "Martin Amini",
+      "venueId": "funnybone",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Touring stand-up comedian Martin Amini live at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-11-jimnorton",
+      "title": "Jim Norton: Stupid Smile",
+      "venueId": "sidesplitters",
+      "date": "2026-12-11",
+      "time": "7:30 PM",
+      "stage": "Main Showroom",
+      "description": "National headliner Jim Norton brings his Stupid Smile tour to Tampa.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-11-salud",
+      "title": "Salud & Happy Days + Annual Holiday Pageant (9:30 PM)",
+      "venueId": "commodore",
+      "date": "2026-12-11",
+      "time": "7:30 PM",
+      "stage": "Main Theater",
+      "description": "True-story Tampa improv followed by The Commodore's Annual Holiday Pageant.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "spitfire-2026-12-11-whoseline",
+      "title": "Whose Line St. Pete (Family-Friendly Improv)",
+      "venueId": "spitfire",
+      "date": "2026-12-11",
+      "time": "7:30 PM",
+      "stage": "Main Stage",
+      "description": "Interactive fast-paced improv games at Spitfire Comedy House.",
+      "url": "https://spitfirecomedy.com/"
+    },
+    {
+      "id": "coastalcomedy-2026-12-11-holiday",
+      "title": "Breaking & Entering Comedy's 2nd Annual Holiday Showcase",
+      "venueId": "coastalcomedy",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "stage": "Coastal Creative",
+      "description": "Holiday stand-up showcase featuring a community food & clothing drive.",
+      "url": "https://coastalcomedynight.com/"
+    },
+    {
+      "id": "stpetestandup-2026-12-11-paw",
+      "title": "Friday Comedy Show at Pinellas Ale Works Brewery",
+      "venueId": "stpetestandup",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "stage": "Pinellas Ale Works",
+      "description": "Craft beer & live stand-up comedy in St. Pete.",
+      "url": "https://stpetestandup.com/"
+    },
+    {
+      "id": "clearwatercomedy-2026-12-11-dark",
+      "title": "The Dark & Dirty Comedy Show",
+      "venueId": "clearwatercomedy",
+      "date": "2026-12-11",
+      "time": "10:30 PM",
+      "stage": "Clearwater Beach",
+      "description": "Unfiltered late-night stand-up comedy on Clearwater Beach.",
+      "url": "https://clearwatercomedyclub.com/"
+    },
+    {
+      "id": "fergs-2026-12-11-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-10/"
     },
     {
       "id": "orpheum-2026-12-12",
@@ -3033,6 +3691,66 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-pittsburgh-penguins/"
     },
     {
+      "id": "funnybone-2026-12-12-alfred",
+      "title": "Alfred Kainga (Multiple Shows)",
+      "venueId": "funnybone",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Alfred Kainga performs multiple Saturday shows at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-12-jimnorton",
+      "title": "Jim Norton: Stupid Smile (Multiple Shows)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Jim Norton Saturday night shows at Side Splitters.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-12-growhouse",
+      "title": "GrowHouse Poetry Slam",
+      "venueId": "commodore",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "stage": "Main Theater",
+      "description": "Live spoken word and performance showcase at The Commodore.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "spitfire-2026-12-12-sat",
+      "title": "Whose Line Uncensored (7:30 PM) & Choose... The Musical! (9:00 PM)",
+      "venueId": "spitfire",
+      "date": "2026-12-12",
+      "time": "7:30 PM",
+      "stage": "Main Stage",
+      "description": "Flagship adult improv followed by a fully improvised Broadway musical.",
+      "url": "https://spitfirecomedy.com/"
+    },
+    {
+      "id": "clearwatercomedy-2026-12-12-headliner",
+      "title": "Clearwater Headliner Series",
+      "venueId": "clearwatercomedy",
+      "date": "2026-12-12",
+      "time": "8:30 PM",
+      "stage": "Clearwater Beach",
+      "description": "Saturday night headlining stand-up showcase.",
+      "url": "https://clearwatercomedyclub.com/"
+    },
+    {
+      "id": "fergs-2026-12-12-twisted-sister-concert",
+      "title": "Twisted Sister Concert",
+      "venueId": "fergs",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/twisted-sister-featuring-sebastian-bach-fergs-pavilion-tickets/14213054&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/twisted-sister-concert/"
+    },
+    {
       "id": "newworld-2026-12-13",
       "title": "Moonstone",
       "venueId": "newworld",
@@ -3063,6 +3781,76 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.cltampa.com/music/"
     },
     {
+      "id": "funnybone-2026-12-13-jimmydore",
+      "title": "Jimmy Dore",
+      "venueId": "funnybone",
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Comedian & political satirist Jimmy Dore live in Ybor City.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-13-yakov",
+      "title": "Yakov Smirnoff & The New York Comedy Experience",
+      "venueId": "sidesplitters",
+      "date": "2026-12-13",
+      "time": "6:00 PM",
+      "stage": "Main Showroom",
+      "description": "Comedy legend Yakov Smirnoff plus The New York Comedy Experience.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-13-yearinreview",
+      "title": "Justin & Kelly's 2026 Year in Review Show",
+      "venueId": "commodore",
+      "date": "2026-12-13",
+      "time": "8:00 PM",
+      "stage": "Main Theater",
+      "description": "Annual year-end comedy recap supporting glioblastoma research.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "fergs-2026-12-13-grupo-niche-038-christma",
+      "title": "Grupo Niche &#038; Christmas Festival",
+      "venueId": "fergs",
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/grupo-niche-colombian-fergs-pavilion-tickets/14406234&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/grupo-niche-christmas-festival/"
+    },
+    {
+      "id": "fergs-2026-12-13-miller-lite-challenge",
+      "title": "Miller Lite Challenge",
+      "venueId": "fergs",
+      "date": "2026-12-13",
+      "time": "12:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/miller-lite-challenge/2026-12-13/"
+    },
+    {
+      "id": "sunshinecity-2026-12-14-mon",
+      "title": "Bob & Jake's Monday Comedy Show",
+      "venueId": "sunshinecity",
+      "date": "2026-12-14",
+      "time": "8:00 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Weekly Monday local stand-up showcase hosted by Jake Polin.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "fergs-2026-12-14-monday-night-football",
+      "title": "Monday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-14",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-14/"
+    },
+    {
       "id": "newworld-2026-12-15",
       "title": "Rickshaw Billie's Burger Patrol",
       "venueId": "newworld",
@@ -3081,6 +3869,116 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Biergarten (Free • All Ages)",
       "description": "Free live jazz jam in the Biergarten (while Rickshaw Billie's Burger Patrol plays the Music Hall).",
       "url": "https://www.newworldtampa.com/events/chops-jam-session-ead75072"
+    },
+    {
+      "id": "funnybone-2026-12-15-sarper",
+      "title": "Sarper Güven",
+      "venueId": "funnybone",
+      "date": "2026-12-15",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Special Tuesday night comedy event at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "gimmick-2026-12-15-openmic",
+      "title": "Tuesday 2-for-1 Open Mic Night (BYOB)",
+      "venueId": "gimmick",
+      "date": "2026-12-15",
+      "time": "8:00 PM",
+      "stage": "Ybor Studio",
+      "description": "Weekly indie stand-up open mic in Ybor City.",
+      "url": "https://www.eventbrite.com/o/the-gimmick-comedy-house-and-art-studio"
+    },
+    {
+      "id": "fergs-2026-12-15-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-15",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-14/"
+    },
+    {
+      "id": "fergs-2026-12-15-closed-for-employee-holi",
+      "title": "CLOSED FOR EMPLOYEE HOLIDAY PARTY",
+      "venueId": "fergs",
+      "date": "2026-12-15",
+      "time": "5:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/closed-for-employee-holiday-party/"
+    },
+    {
+      "id": "sidesplitters-2026-12-16-mailman",
+      "title": "That 1 Mailman (Special Event)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-16",
+      "time": "8:00 PM",
+      "stage": "Main Showroom",
+      "description": "Special Wednesday comedy event with That 1 Mailman.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "sunshinecity-2026-12-16-wed",
+      "title": "Stand Up Confidential Showcase",
+      "venueId": "sunshinecity",
+      "date": "2026-12-16",
+      "time": "8:00 PM",
+      "stage": "St. Pete Beach Club",
+      "description": "Mid-week unfiltered showcase of rising stars and seasoned comics.",
+      "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "sidesplitters-2026-12-17-brittany",
+      "title": "Brittany Brave",
+      "venueId": "sidesplitters",
+      "date": "2026-12-17",
+      "time": "8:00 PM",
+      "stage": "Main Showroom",
+      "description": "Stand-up comedian Brittany Brave live at Side Splitters.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "commodore-2026-12-17-sketch",
+      "title": "Sketch Writing & Performance Class Revue",
+      "venueId": "commodore",
+      "date": "2026-12-17",
+      "time": "8:30 PM",
+      "stage": "Main Theater",
+      "description": "Original live sketch comedy showcase at The Commodore.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "stpetestandup-2026-12-17-ultra",
+      "title": "St. Pete BYOB Comedy Show at Ultra Mundane",
+      "venueId": "stpetestandup",
+      "date": "2026-12-17",
+      "time": "7:30 PM",
+      "stage": "Ultra Mundane",
+      "description": "Intimate BYOB stand-up comedy showcase in St. Petersburg.",
+      "url": "https://stpetestandup.com/"
+    },
+    {
+      "id": "fergs-2026-12-17-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-17",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-16/"
+    },
+    {
+      "id": "fergs-2026-12-17-thursday-night-football",
+      "title": "Thursday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-17",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/thursday-night-football/2026-12-17/"
     },
     {
       "id": "orpheum-2026-12-18",
@@ -3163,6 +4061,76 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-calgary-flames/"
     },
     {
+      "id": "funnybone-2026-12-18-sommore",
+      "title": "Sommore",
+      "venueId": "funnybone",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "The Queen of Comedy, Sommore, headlines Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-18-davelandau",
+      "title": "Dave Landau (Special Event)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "stage": "Main Showroom",
+      "description": "Dave Landau headlines Friday night at Side Splitters.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "spitfire-2026-12-18-whoseline",
+      "title": "Whose Line St. Pete (Family-Friendly Improv)",
+      "venueId": "spitfire",
+      "date": "2026-12-18",
+      "time": "7:30 PM",
+      "stage": "Main Stage",
+      "description": "Interactive fast-paced improv games at Spitfire Comedy House.",
+      "url": "https://spitfirecomedy.com/"
+    },
+    {
+      "id": "coastalcomedy-2026-12-18-keller",
+      "title": "Jeffrey Keller Live",
+      "venueId": "coastalcomedy",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "stage": "Coastal Creative",
+      "description": "Stand-up comedian Jeffrey Keller headlines Coastal Comedy Night.",
+      "url": "https://coastalcomedynight.com/"
+    },
+    {
+      "id": "clearwatercomedy-2026-12-18-mark",
+      "title": "Mark Christopher (Headliner)",
+      "venueId": "clearwatercomedy",
+      "date": "2026-12-18",
+      "time": "8:30 PM",
+      "stage": "Clearwater Beach",
+      "description": "Headliner Mark Christopher live at Clearwater Comedy Club.",
+      "url": "https://clearwatercomedyclub.com/"
+    },
+    {
+      "id": "fergs-2026-12-18-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-17/"
+    },
+    {
+      "id": "fergs-2026-12-18-crossfire-creek",
+      "title": "Crossfire Creek",
+      "venueId": "fergs",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/crossfire-creek-9/"
+    },
+    {
       "id": "skippers-2026-12-19",
       "title": "Eric Johanson",
       "venueId": "skippers",
@@ -3243,6 +4211,76 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.eventbrite.com/e/k-pop-rave-holiday-tickets-2005045483014?aff=odwdwdspacecraft"
     },
     {
+      "id": "funnybone-2026-12-19-sommore",
+      "title": "Sommore",
+      "venueId": "funnybone",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "The Queen of Comedy, Sommore, headlines Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-19-davelandau",
+      "title": "Dave Landau + Tanael Joachim (Late Show)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-19",
+      "time": "7:30 PM",
+      "stage": "Main Showroom",
+      "description": "Dave Landau followed by late-night headliner Tanael Joachim.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "gimmick-2026-12-19-micah",
+      "title": "Micah Tarver LIVE (BYOB)",
+      "venueId": "gimmick",
+      "date": "2026-12-19",
+      "time": "8:00 PM",
+      "stage": "Ybor Studio",
+      "description": "Headliner Micah Tarver live at The Gimmick Comedy House.",
+      "url": "https://www.eventbrite.com/o/the-gimmick-comedy-house-and-art-studio"
+    },
+    {
+      "id": "spitfire-2026-12-19-sat",
+      "title": "Whose Line Uncensored (7:30 PM) & Choose... The Musical! (9:00 PM)",
+      "venueId": "spitfire",
+      "date": "2026-12-19",
+      "time": "7:30 PM",
+      "stage": "Main Stage",
+      "description": "Flagship adult improv followed by a fully improvised Broadway musical.",
+      "url": "https://spitfirecomedy.com/"
+    },
+    {
+      "id": "coastalcomedy-2026-12-19-keller",
+      "title": "Jeffrey Keller Live",
+      "venueId": "coastalcomedy",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "stage": "Coastal Creative",
+      "description": "Saturday night stand-up with Jeffrey Keller at Coastal Creative.",
+      "url": "https://coastalcomedynight.com/"
+    },
+    {
+      "id": "clearwatercomedy-2026-12-19-mark",
+      "title": "Mark Christopher (Headliner)",
+      "venueId": "clearwatercomedy",
+      "date": "2026-12-19",
+      "time": "8:30 PM",
+      "stage": "Clearwater Beach",
+      "description": "Headliner Mark Christopher live at Clearwater Comedy Club.",
+      "url": "https://clearwatercomedyclub.com/"
+    },
+    {
+      "id": "fergs-2026-12-19-pitch-a-friend",
+      "title": "Pitch a Friend",
+      "venueId": "fergs",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/pitch-a-friend-5/"
+    },
+    {
       "id": "benchmark-2026-12-20",
       "title": "Trans-Siberian Orchestra – The Ghosts of Christmas Eve",
       "venueId": "benchmark",
@@ -3273,6 +4311,66 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.newworldtampa.com/events/punk-rock-flea-market"
     },
     {
+      "id": "funnybone-2026-12-20-sommore",
+      "title": "Sommore",
+      "venueId": "funnybone",
+      "date": "2026-12-20",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "The Queen of Comedy, Sommore, closes out her weekend run.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-20-abelardo",
+      "title": "Travis Holp Live & Abelardo (En Español)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-20",
+      "time": "6:00 PM",
+      "stage": "Main Showroom",
+      "description": "Life Afterlife: Travis Holp Live and Abelardo (En Español).",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "fergs-2026-12-20-miller-lite-challenge",
+      "title": "Miller Lite Challenge",
+      "venueId": "fergs",
+      "date": "2026-12-20",
+      "time": "12:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/miller-lite-challenge/2026-12-20/"
+    },
+    {
+      "id": "commodore-2026-12-21-openmic",
+      "title": "Third Mondays Open Mic",
+      "venueId": "commodore",
+      "date": "2026-12-21",
+      "time": "8:00 PM",
+      "stage": "Main Theater",
+      "description": "Monthly open mic comedy & indie performance night.",
+      "url": "https://commodorecomedy.com/"
+    },
+    {
+      "id": "fergs-2026-12-21-monday-night-football",
+      "title": "Monday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-21",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-21/"
+    },
+    {
+      "id": "fergs-2026-12-22-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-21/"
+    },
+    {
       "id": "benchmark-2026-12-23-tampa-bay-lightning-vs-s",
       "title": "Tampa Bay Lightning vs. St. Louis Blues",
       "venueId": "benchmark",
@@ -3281,6 +4379,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-st-louis-blues/"
+    },
+    {
+      "id": "fergs-2026-12-24-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-24",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-23/"
+    },
+    {
+      "id": "fergs-2026-12-24-thursday-night-football",
+      "title": "Thursday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-24",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/thursday-night-football/2026-12-24/"
+    },
+    {
+      "id": "fergs-2026-12-25-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-25",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-24/"
     },
     {
       "id": "ritzybor-2026-12-26",
@@ -3303,6 +4431,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.shuffletampa.com/"
     },
     {
+      "id": "funnybone-2026-12-26-markviera",
+      "title": "Mark Viera",
+      "venueId": "funnybone",
+      "date": "2026-12-26",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Post-Christmas weekend stand-up with Mark Viera.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-26-cam",
+      "title": "Cam Bertrand",
+      "venueId": "sidesplitters",
+      "date": "2026-12-26",
+      "time": "7:30 PM",
+      "stage": "Main Showroom",
+      "description": "Wild 'N Out star Cam Bertrand live at Side Splitters.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "clearwatercomedy-2026-12-26-heavy",
+      "title": "Heavy Hitters Comedy Show",
+      "venueId": "clearwatercomedy",
+      "date": "2026-12-26",
+      "time": "8:30 PM",
+      "stage": "Clearwater Beach",
+      "description": "Post-Christmas showcase featuring top Tampa Bay heavy-hitting comics.",
+      "url": "https://clearwatercomedyclub.com/"
+    },
+    {
       "id": "hardrock-2026-12-27",
       "title": "Steve Aoki Pool Party",
       "venueId": "hardrock",
@@ -3323,6 +4481,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/gaffigan-2026/"
     },
     {
+      "id": "funnybone-2026-12-27-markviera",
+      "title": "Mark Viera",
+      "venueId": "funnybone",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Mark Viera live at Tampa Funny Bone.",
+      "url": "https://tampa.funnybone.com/events/"
+    },
+    {
+      "id": "sidesplitters-2026-12-27-cam",
+      "title": "Cam Bertrand & Comic's Night Out",
+      "venueId": "sidesplitters",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "stage": "Main Showroom",
+      "description": "Cam Bertrand plus Comic's Night Out special event.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "fergs-2026-12-27-miller-lite-challenge",
+      "title": "Miller Lite Challenge",
+      "venueId": "fergs",
+      "date": "2026-12-27",
+      "time": "12:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/miller-lite-challenge/2026-12-27/"
+    },
+    {
       "id": "benchmark-2026-12-28-wwe-raw-038-wwe-smackdow",
       "title": "WWE RAW &#038; WWE Smackdown",
       "venueId": "benchmark",
@@ -3331,6 +4519,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "&lt;p&gt;SEE ALL YOUR FAVORITE SUPERSTARS INCLUDING SETH ‘FREAKIN’ ROLLINS THE BLOODLINE LA KNIGHT OBA FEMI BRON BREAKKER THE JUDGEMENT DAY THE AMERICAN NIGHTMARE CODY RHODES CM PUNK TRICK WILLIAMS GUNTHER JADE CARGILL TIFFANY STRATTON …AND MANY MORE! &nbsp; Lineup is subject to change.&lt;/p&gt;\\n",
       "url": "https://www.benchmarkintlarena.com/event/wwe-2026/"
+    },
+    {
+      "id": "fergs-2026-12-28-monday-night-football",
+      "title": "Monday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-28",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-28/"
     },
     {
       "id": "fergs-2026-12-29",
@@ -3353,6 +4551,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.newworldtampa.com/events/off-the-dome-hip-hop-dj-and-open-mic-aba2185f"
     },
     {
+      "id": "fergs-2026-12-29-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-29",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-28/"
+    },
+    {
       "id": "benchmark-2026-12-30-tampa-bay-lightning-vs-n",
       "title": "Tampa Bay Lightning vs. Nashville Predators",
       "venueId": "benchmark",
@@ -3361,6 +4569,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-nashville-predators-2/"
+    },
+    {
+      "id": "fergs-2026-12-30-sevendust-concert",
+      "title": "Sevendust Concert",
+      "venueId": "fergs",
+      "date": "2026-12-30",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/sevendust-fergs-pavilion-tickets/14364724&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/sevendust-concert/"
     },
     {
       "id": "hardrock-2026-12-31",
@@ -3393,6 +4611,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.cltampa.com/music/"
     },
     {
+      "id": "sidesplitters-2026-12-31-luis",
+      "title": "Luis J. Gomez (New Year's Eve Special – 2 Shows)",
+      "venueId": "sidesplitters",
+      "date": "2026-12-31",
+      "time": "7:30 PM",
+      "stage": "Main Showroom",
+      "description": "Ring in 2027 with Luis J. Gomez at Side Splitters Tampa.",
+      "url": "https://punchup.live/venue/sidesplitterscomedytampa"
+    },
+    {
+      "id": "fergs-2026-12-31-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-31",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-30/"
+    },
+    {
+      "id": "fergs-2026-12-31-thursday-night-football",
+      "title": "Thursday Night Football",
+      "venueId": "fergs",
+      "date": "2026-12-31",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/thursday-night-football/2026-12-31/"
+    },
+    {
       "id": "benchmark-2026-12-31-tampa-bay-lightning-vs-m",
       "title": "Tampa Bay Lightning vs. Montreal Canadiens",
       "venueId": "benchmark",
@@ -3411,6 +4659,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Music Hall",
       "description": "Alt-rock artist Sawyer Hill kicks off New Year's Day in the New World Music Hall.",
       "url": "https://www.newworldtampa.com/events"
+    },
+    {
+      "id": "fergs-2027-01-01-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2027-01-01",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-31/"
+    },
+    {
+      "id": "fergs-2027-01-01-new-years-eve-party-in-t",
+      "title": "New Years Eve Party in the Clubhouse",
+      "venueId": "fergs",
+      "date": "2027-01-01",
+      "time": "9:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;VIP options available&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/new-years-eve-party-in-the-clubhouse/"
     },
     {
       "id": "orpheum-2027-01-02",
@@ -3441,6 +4709,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite)",
       "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
       "url": "https://www.eventbrite.com/e/cold-steel-tickets-2002091841593?aff=odwdwdspacecraft"
+    },
+    {
+      "id": "fergs-2027-01-03-miller-lite-challenge",
+      "title": "Miller Lite Challenge",
+      "venueId": "fergs",
+      "date": "2027-01-03",
+      "time": "12:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/miller-lite-challenge/2027-01-03/"
+    },
+    {
+      "id": "benchmark-2027-01-03-tampa-bay-lightning-vs-b",
+      "title": "Tampa Bay Lightning vs. Buffalo Sabres",
+      "venueId": "benchmark",
+      "date": "2027-01-03",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-buffalo-sabres-2/"
     },
     {
       "id": "jannus-2027-01-06",

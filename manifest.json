@@ -1,7 +1,7 @@
 {
-  "name": "Tampa Bay Live Music Calendar",
+  "name": "Tampa Bay Live Music & Comedy Calendar",
   "short_name": "TB Music",
-  "description": "Live Music & Concert Calendar for 19+ Venues Around Tampa Bay",
+  "description": "Live Music & Comedy Calendar for 30 Venues Around Tampa Bay",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b0e17",
