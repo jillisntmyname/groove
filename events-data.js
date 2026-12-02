@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-01T17:20:36.863Z",
+  "lastUpdated": "2026-12-02T07:26:15.229Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -2421,6 +2421,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-ar-pine-bluff/"
     },
     {
+      "id": "localbreweries-2026-12-02-eli-young-band-st-peters",
+      "title": "Eli Young Band - St. Petersburg - Jannus Live - Dec 2, 2026",
+      "venueId": "jannus",
+      "date": "2026-12-02",
+      "time": "2:00 PM",
+      "stage": "Jannus Live",
+      "description": "Eli Young Band at Jannus Live on Dec 2, 2026",
+      "url": "https://www.jambase.com/show/eli-young-band-jannus-live-20261202"
+    },
+    {
+      "id": "localbreweries-2026-12-02-jacoozy-tampa-new-world-",
+      "title": "Jacoozy - Tampa - New World Tampa - Dec 2, 2026",
+      "venueId": "newworld",
+      "date": "2026-12-02",
+      "time": "3:00 PM",
+      "stage": "New World Tampa",
+      "description": "Jacoozy at New World Tampa on Dec 2, 2026",
+      "url": "https://www.jambase.com/show/jacoozy-new-world-tampa-20261202"
+    },
+    {
       "id": "newworld-2026-12-03",
       "title": "Philip Bowen & In Her Own Words",
       "venueId": "newworld",
@@ -2559,6 +2579,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Comedy Room",
       "description": "Stand-up comedy with Russ Nagel at Snappers Palm Harbor.",
       "url": "https://www.snapperspalmharbor.com/"
+    },
+    {
+      "id": "localbreweries-2026-12-03-oro-solido-tampa-seminol",
+      "title": "Oro Solido - Tampa - Seminole Hard Rock Hotel &#038; Casino - Dec 3, 2026",
+      "venueId": "hardrock",
+      "date": "2026-12-03",
+      "time": "4:00 PM",
+      "stage": "Seminole Hard Rock Hotel &#038; Casino",
+      "description": "Oro Solido at Seminole Hard Rock Hotel &#038; Casino on Dec 3, 2026",
+      "url": "https://www.jambase.com/show/oro-solido-seminole-hard-rock-hotel-casino-20261203"
+    },
+    {
+      "id": "localbreweries-2026-12-03-dave-koz-sarasota-van-we",
+      "title": "Dave Koz - Sarasota - Van Wezel Performing Arts Hall - Dec 3, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-03",
+      "time": "2:00 PM",
+      "stage": "Van Wezel Performing Arts Hall",
+      "description": "Dave Koz at Van Wezel Performing Arts Hall on Dec 3, 2026",
+      "url": "https://www.jambase.com/show/dave-koz-van-wezel-performing-arts-hall-20261203"
+    },
+    {
+      "id": "localbreweries-2026-12-03-the-original-wailers-st-",
+      "title": "The Original Wailers - St. Petersburg - Jannus Live - Dec 3, 2026",
+      "venueId": "jannus",
+      "date": "2026-12-03",
+      "time": "2:00 PM",
+      "stage": "Jannus Live",
+      "description": "The Original Wailers at Jannus Live on Dec 3, 2026",
+      "url": "https://www.jambase.com/show/the-original-wailers-jannus-live-20261203"
     },
     {
       "id": "orpheum-2026-12-04",
@@ -2729,6 +2779,96 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Clearwater Beach",
       "description": "Unfiltered late-night stand-up comedy on Clearwater Beach.",
       "url": "https://clearwatercomedyclub.com/"
+    },
+    {
+      "id": "localbreweries-2026-12-04-orange-blossom-revue",
+      "title": "Orange Blossom Revue",
+      "venueId": "localbreweries",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "Lake Wailes Park",
+      "description": "Orange Blossom Revue on Dec 4 - 5, 2026 in Lake Wales, FL",
+      "url": "https://www.jambase.com/festival/orange-blossom-revue-2026"
+    },
+    {
+      "id": "localbreweries-2026-12-04-senses-fail-st-petersbur",
+      "title": "Senses Fail - St. Petersburg - Jannus Live - Dec 4, 2026",
+      "venueId": "jannus",
+      "date": "2026-12-04",
+      "time": "1:00 PM",
+      "stage": "Jannus Live",
+      "description": "Senses Fail at Jannus Live on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/senses-fail-jannus-live-20261204"
+    },
+    {
+      "id": "localbreweries-2026-12-04-samantha-fish-clearwater",
+      "title": "Samantha Fish - Clearwater - Bilheimer Capitol Theatre - Dec 4, 2026",
+      "venueId": "capitoltheatre",
+      "date": "2026-12-04",
+      "time": "2:30 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Samantha Fish at Bilheimer Capitol Theatre on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/samantha-fish-bilheimer-capitol-theatre-20261204"
+    },
+    {
+      "id": "localbreweries-2026-12-04-dave-koz-clearwater-ruth",
+      "title": "Dave Koz - Clearwater - Ruth Eckerd Hall - Dec 4, 2026",
+      "venueId": "rutheckerd",
+      "date": "2026-12-04",
+      "time": "3:00 PM",
+      "stage": "Ruth Eckerd Hall",
+      "description": "Dave Koz at Ruth Eckerd Hall on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/dave-koz-ruth-eckerd-hall-20261204"
+    },
+    {
+      "id": "localbreweries-2026-12-04-lou-gramm-st-petersburg-",
+      "title": "Lou Gramm - St. Petersburg - Ferg's Sports Bar &#038; Grill - Dec 4, 2026",
+      "venueId": "fergs",
+      "date": "2026-12-04",
+      "time": "2:00 PM",
+      "stage": "Ferg's Sports Bar &#038; Grill",
+      "description": "Lou Gramm at Ferg's Sports Bar &#038; Grill on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/lou-gramm-fergs-sports-bar-grill-20261204"
+    },
+    {
+      "id": "localbreweries-2026-12-04-trisha-paytas-st-petersb",
+      "title": "Trisha Paytas - St. Petersburg - Duke Energy Center for the Arts – Mahaffey Theater - Dec 4, 2026",
+      "venueId": "mahaffey",
+      "date": "2026-12-04",
+      "time": "2:30 PM",
+      "stage": "Duke Energy Center for the Arts – Mahaffey Theater",
+      "description": "Trisha Paytas at Duke Energy Center for the Arts – Mahaffey Theater on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/trisha-paytas-duke-energy-center-for-the-arts-mahaffey-theater-20261204"
+    },
+    {
+      "id": "localbreweries-2026-12-04-big-something-tampa-zodi",
+      "title": "Big Something - Tampa - Zodiac Nightclub Tampa Bay - Dec 4, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "Zodiac Nightclub Tampa Bay",
+      "description": "Big Something at Zodiac Nightclub Tampa Bay on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/big-something-zodiac-nightclub-tampa-bay-20261204"
+    },
+    {
+      "id": "localbreweries-2026-12-04-close-friends-only-tampa",
+      "title": "Close Friends Only - Tampa - The Ritz Ybor - Dec 4, 2026",
+      "venueId": "ritzybor",
+      "date": "2026-12-04",
+      "time": "5:30 PM",
+      "stage": "The Ritz Ybor",
+      "description": "Close Friends Only at The Ritz Ybor on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/close-friends-only-the-ritz-ybor-20261204"
+    },
+    {
+      "id": "localbreweries-2026-12-04-phenomenal-animal-englew",
+      "title": "Phenomenal Animal - Englewood - SandBar Tiki & Grille - Dec 4, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "SandBar Tiki & Grille",
+      "description": "Phenomenal Animal at SandBar Tiki & Grille on Dec 4, 2026",
+      "url": "https://www.jambase.com/show/phenomenal-animal-sandbar-tiki-grille-20261204"
     },
     {
       "id": "orpheum-2026-12-05",
@@ -2961,6 +3101,86 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://spitfirecomedy.com/"
     },
     {
+      "id": "localbreweries-2026-12-05-tyla-tampa-yuengling-cen",
+      "title": "Tyla - Tampa - Yuengling Center - Dec 5, 2026",
+      "venueId": "yuengling",
+      "date": "2026-12-05",
+      "time": "3:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Tyla at Yuengling Center on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/tyla-yuengling-center-20261205"
+    },
+    {
+      "id": "localbreweries-2026-12-05-state-champs-st-petersbu",
+      "title": "State Champs - St. Petersburg - Jannus Live - Dec 5, 2026",
+      "venueId": "jannus",
+      "date": "2026-12-05",
+      "time": "1:00 PM",
+      "stage": "Jannus Live",
+      "description": "State Champs at Jannus Live on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/state-champs-jannus-live-20261205"
+    },
+    {
+      "id": "localbreweries-2026-12-05-out-of-office-tampa-the-",
+      "title": "Out of Office - Tampa - The Ritz Ybor - Dec 5, 2026",
+      "venueId": "ritzybor",
+      "date": "2026-12-05",
+      "time": "12:00 PM",
+      "stage": "The Ritz Ybor",
+      "description": "Out of Office at The Ritz Ybor on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/out-of-office-the-ritz-ybor-20261205"
+    },
+    {
+      "id": "localbreweries-2026-12-05-gorgon-city-tampa-the-ri",
+      "title": "Gorgon City - Tampa - The Ritz Ybor - Dec 5, 2026",
+      "venueId": "ritzybor",
+      "date": "2026-12-05",
+      "time": "5:00 PM",
+      "stage": "The Ritz Ybor",
+      "description": "Gorgon City at The Ritz Ybor on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/gorgon-city-the-ritz-ybor-20261205"
+    },
+    {
+      "id": "localbreweries-2026-12-05-hayden-coffman-largo-cow",
+      "title": "Hayden Coffman - Largo - Cowboys Dance Hall - Dec 5, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-05",
+      "time": "2:00 PM",
+      "stage": "Cowboys Dance Hall",
+      "description": "Hayden Coffman at Cowboys Dance Hall on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/hayden-coffman-cowboys-dance-hall-20261205"
+    },
+    {
+      "id": "localbreweries-2026-12-05-dark-star-orchestra-clea",
+      "title": "Dark Star Orchestra - Clearwater - The BayCare Sound - Dec 5, 2026",
+      "venueId": "baycaresound",
+      "date": "2026-12-05",
+      "time": "2:00 PM",
+      "stage": "The BayCare Sound",
+      "description": "Dark Star Orchestra at The BayCare Sound on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/dark-star-orchestra-the-baycare-sound-20261205"
+    },
+    {
+      "id": "localbreweries-2026-12-05-the-musical-box-clearwat",
+      "title": "The Musical Box - Clearwater - Bilheimer Capitol Theatre - Dec 5, 2026",
+      "venueId": "capitoltheatre",
+      "date": "2026-12-05",
+      "time": "3:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "The Musical Box at Bilheimer Capitol Theatre on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/the-musical-box-bilheimer-capitol-theatre-20261205"
+    },
+    {
+      "id": "localbreweries-2026-12-05-phenomenal-animal-ellent",
+      "title": "Phenomenal Animal - Ellenton - Woody's River Roo - Dec 5, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-05",
+      "time": "7:00 PM",
+      "stage": "Woody's River Roo",
+      "description": "Phenomenal Animal at Woody's River Roo on Dec 5, 2026",
+      "url": "https://www.jambase.com/show/phenomenal-animal-woodys-river-roo-20261205"
+    },
+    {
       "id": "capitol-2026-12-06",
       "title": "Pure Prairie League",
       "venueId": "capitoltheatre",
@@ -3039,6 +3259,46 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Clearwater Beach",
       "description": "Weekly Sunday stand-up showcase on Clearwater Beach.",
       "url": "https://clearwatercomedyclub.com/"
+    },
+    {
+      "id": "localbreweries-2026-12-06-silvestre-dangond-tampa-",
+      "title": "Silvestre Dangond - Tampa - Yuengling Center - Dec 6, 2026",
+      "venueId": "yuengling",
+      "date": "2026-12-06",
+      "time": "3:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Silvestre Dangond at Yuengling Center on Dec 6, 2026",
+      "url": "https://www.jambase.com/show/silvestre-dangond-yuengling-center-20261206"
+    },
+    {
+      "id": "localbreweries-2026-12-06-pure-prairie-league-clea",
+      "title": "Pure Prairie League - Clearwater - Bilheimer Capitol Theatre - Dec 6, 2026",
+      "venueId": "capitoltheatre",
+      "date": "2026-12-06",
+      "time": "2:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Pure Prairie League at Bilheimer Capitol Theatre on Dec 6, 2026",
+      "url": "https://www.jambase.com/show/pure-prairie-league-bilheimer-capitol-theatre-20261206"
+    },
+    {
+      "id": "localbreweries-2026-12-06-in-her-own-words-tampa-n",
+      "title": "In Her Own Words - Tampa - New World Tampa - Dec 6, 2026",
+      "venueId": "newworld",
+      "date": "2026-12-06",
+      "time": "2:00 PM",
+      "stage": "New World Tampa",
+      "description": "In Her Own Words at New World Tampa on Dec 6, 2026",
+      "url": "https://www.jambase.com/show/in-her-own-words-new-world-tampa-20261206"
+    },
+    {
+      "id": "localbreweries-2026-12-06-sarasota-orchestra-saras",
+      "title": "Sarasota Orchestra - Sarasota - Van Wezel Performing Arts Hall - Dec 6, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-06",
+      "time": "9:30 AM",
+      "stage": "Van Wezel Performing Arts Hall",
+      "description": "Sarasota Orchestra at Van Wezel Performing Arts Hall on Dec 6, 2026",
+      "url": "https://www.jambase.com/show/sarasota-orchestra-van-wezel-performing-arts-hall-20261206"
     },
     {
       "id": "straz-2026-12-07",
@@ -3171,6 +3431,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/trivia/2026-12-07/"
     },
     {
+      "id": "localbreweries-2026-12-08-paralandra-winter-haven-",
+      "title": "Paralandra - Winter Haven - Jessie's Lounge - Dec 8, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-08",
+      "time": "12:00 PM",
+      "stage": "Jessie's Lounge",
+      "description": "Paralandra at Jessie's Lounge on Dec 8, 2026",
+      "url": "https://www.jambase.com/show/paralandra-jessies-lounge-20261208"
+    },
+    {
       "id": "orpheum-2026-12-09",
       "title": "Summer Hoop ('Self Disrespect' EP Release Show)",
       "venueId": "orpheum",
@@ -3259,6 +3529,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/crownz-trio-2/"
+    },
+    {
+      "id": "localbreweries-2026-12-09-mushroomhead-winter-have",
+      "title": "Mushroomhead - Winter Haven - Jessie's Lounge - Dec 9, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-09",
+      "time": "12:00 PM",
+      "stage": "Jessie's Lounge",
+      "description": "Mushroomhead at Jessie's Lounge on Dec 9, 2026",
+      "url": "https://www.jambase.com/show/mushroomhead-jessies-lounge-20261209"
     },
     {
       "id": "orpheum-2026-12-10",
@@ -3579,6 +3859,106 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
       "url": "https://fergssportsbar.com/event/trivia-night/2026-12-10/"
+    },
+    {
+      "id": "localbreweries-2026-12-11-usher-tampa-raymond-jame",
+      "title": "Usher - Tampa - Raymond James Stadium - Dec 11, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-11",
+      "time": "2:00 PM",
+      "stage": "Raymond James Stadium",
+      "description": "Usher at Raymond James Stadium on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/usher-raymond-james-stadium-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-we-belong-here-tampa-bay",
+      "title": "We Belong Here Tampa Bay",
+      "venueId": "localbreweries",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "stage": "Armature Works",
+      "description": "We Belong Here Tampa Bay on Dec 11 - 13, 2026 in Tampa, FL",
+      "url": "https://www.jambase.com/festival/we-belong-here-tampa-bay-2026"
+    },
+    {
+      "id": "localbreweries-2026-12-11-twisted-sister-st-peters",
+      "title": "Twisted Sister - St. Petersburg - Ferg's Sports Bar &#038; Grill - Dec 11, 2026",
+      "venueId": "fergs",
+      "date": "2026-12-11",
+      "time": "2:00 PM",
+      "stage": "Ferg's Sports Bar &#038; Grill",
+      "description": "Twisted Sister at Ferg's Sports Bar &#038; Grill on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/twisted-sister-fergs-sports-bar-grill-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-three-dog-night-lakeland",
+      "title": "Three Dog Night - Lakeland - RP Funding Center - Dec 11, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-11",
+      "time": "3:00 PM",
+      "stage": "RP Funding Center",
+      "description": "Three Dog Night at RP Funding Center on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/three-dog-night-rp-funding-center-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-flamingosis-tampa-the-or",
+      "title": "Flamingosis - Tampa - The Orpheum - Dec 11, 2026",
+      "venueId": "orpheum",
+      "date": "2026-12-11",
+      "time": "3:00 PM",
+      "stage": "The Orpheum",
+      "description": "Flamingosis at The Orpheum on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/flamingosis-the-orpheum-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-lily-rose-st-petersburg-",
+      "title": "Lily Rose - St. Petersburg - Jannus Live - Dec 11, 2026",
+      "venueId": "jannus",
+      "date": "2026-12-11",
+      "time": "3:00 PM",
+      "stage": "Jannus Live",
+      "description": "Lily Rose at Jannus Live on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/lily-rose-jannus-live-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-gorillat-tampa-the-ritz-",
+      "title": "GorillaT - Tampa - The Ritz Ybor - Dec 11, 2026",
+      "venueId": "ritzybor",
+      "date": "2026-12-11",
+      "time": "5:00 PM",
+      "stage": "The Ritz Ybor",
+      "description": "GorillaT at The Ritz Ybor on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/gorillat-the-ritz-ybor-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-treehouse-st-petersburg-",
+      "title": "TreeHouse! - St. Petersburg - Bayboro Brewing Co. - Dec 11, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-11",
+      "time": "3:00 PM",
+      "stage": "Bayboro Brewing Co.",
+      "description": "TreeHouse! at Bayboro Brewing Co. on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/treehouse-bayboro-brewing-co-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-brock-butler-tampa-skipp",
+      "title": "Brock Butler - Tampa - Skipper's Smokehouse - Dec 11, 2026",
+      "venueId": "skippers",
+      "date": "2026-12-11",
+      "time": "3:00 PM",
+      "stage": "Skipper's Smokehouse",
+      "description": "Brock Butler at Skipper's Smokehouse on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/brock-butler-skippers-smokehouse-20261211"
+    },
+    {
+      "id": "localbreweries-2026-12-11-vienna-light-orchestra-s",
+      "title": "Vienna Light Orchestra - St. Petersburg - Duke Energy Center for the Arts – Mahaffey Theater - Dec 11, 2026",
+      "venueId": "mahaffey",
+      "date": "2026-12-11",
+      "time": "2:00 PM",
+      "stage": "Duke Energy Center for the Arts – Mahaffey Theater",
+      "description": "Vienna Light Orchestra at Duke Energy Center for the Arts – Mahaffey Theater on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/vienna-light-orchestra-duke-energy-center-for-the-arts-mahaffey-theater-20261211"
     },
     {
       "id": "orpheum-2026-12-12",
@@ -3929,6 +4309,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "St. Pete Beach Club",
       "description": "Mid-week unfiltered showcase of rising stars and seasoned comics.",
       "url": "https://sunshinecitycomedyclub.com/"
+    },
+    {
+      "id": "yuengling-2026-12-16-south-florida-women-8217",
+      "title": "South Florida Women's Basketball vs. Longwood",
+      "venueId": "yuengling",
+      "date": "2026-12-16",
+      "time": "7:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-longwood/"
     },
     {
       "id": "sidesplitters-2026-12-17-brittany",
@@ -4339,6 +4729,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/miller-lite-challenge/2026-12-20/"
+    },
+    {
+      "id": "orpheum-2026-12-20-967874",
+      "title": "The Second Annual Christmas Slammer Toy Drive",
+      "venueId": "orpheum",
+      "date": "2026-12-20",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/the-second-annual-christmas-slammer-toy-drive-tickets-2005668967874?aff=odwdwdspacecraft"
     },
     {
       "id": "commodore-2026-12-21-openmic",
