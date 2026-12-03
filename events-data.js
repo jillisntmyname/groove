@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-02T07:26:15.229Z",
+  "lastUpdated": "2026-12-03T12:11:51.321Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -4369,6 +4369,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/thursday-night-football/2026-12-17/"
+    },
+    {
+      "id": "yuengling-2026-12-17-south-florida-men-8217-s",
+      "title": "South Florida Men's Basketball vs. Alabama",
+      "venueId": "yuengling",
+      "date": "2026-12-17",
+      "time": "11:59 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-alabama/"
     },
     {
       "id": "orpheum-2026-12-18",
