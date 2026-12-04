@@ -40,6 +40,7 @@ function decodeHtml(str) {
     .replace(/&#039;/g, "'")
     .replace(/&#8211;/g, '–')
     .replace(/&#8217;/g, "'")
+    .replace(/&rsquo;/g, "'")
     .replace(/<[^>]+>/g, '')
     .trim();
 }
@@ -72,14 +73,35 @@ function extractJsonLdEvents(html, defaultVenue) {
           (Array.isArray(type) && type.some(t => t.includes('Event')));
 
         if (isEvent && item.name && item.startDate) {
-          const dt = new Date(item.startDate);
-          if (!isNaN(dt.getTime())) {
-            const isoDate = dt.toISOString().slice(0, 10);
-            const timeStr = dt.toLocaleTimeString('en-US', {
-              hour: 'numeric',
-              minute: '2-digit',
-              timeZone: 'America/New_York'
-            });
+          const rawStart = String(item.startDate).trim();
+          let isoDate = null;
+          let timeStr = '7:30 PM';
+
+          if (/^\d{4}-\d{2}-\d{2}$/.test(rawStart)) {
+            isoDate = rawStart;
+          } else {
+            const localIsoMatch = rawStart.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})(?::\d{2})?$/);
+            if (localIsoMatch) {
+              isoDate = localIsoMatch[1];
+              const h24 = parseInt(localIsoMatch[2], 10);
+              const mins = localIsoMatch[3];
+              const ampm = h24 >= 12 ? 'PM' : 'AM';
+              const h12 = h24 % 12 || 12;
+              timeStr = `${h12}:${mins} ${ampm}`;
+            } else {
+              const dt = new Date(rawStart);
+              if (!isNaN(dt.getTime())) {
+                isoDate = dt.toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+                timeStr = dt.toLocaleTimeString('en-US', {
+                  hour: 'numeric',
+                  minute: '2-digit',
+                  timeZone: 'America/New_York'
+                });
+              }
+            }
+          }
+
+          if (isoDate) {
             const locName = (item.location && item.location.name) || defaultVenue.name;
             results.push({
               id: `${defaultVenue.id}-${isoDate}-${slugify(item.name).slice(0, 24)}`,
@@ -212,6 +234,137 @@ const ORPHEUM_TICKETING_FEEDS = [
   }
 ];
 
+const SKIPPERS_TICKETING_FEEDS = [
+  {
+    name: "Skipper's Smokehouse Official Prekindle Box Office",
+    url: 'https://www.prekindle.com/events/skippers-smokehouse',
+    type: 'prekindle'
+  },
+  {
+    name: "JamBase – Skipper's Smokehouse Schedule",
+    url: 'https://www.jambase.com/venue/skippers-smokehouse',
+    type: 'jambase'
+  }
+];
+
+function normalizeEventUrlKey(url) {
+  return String(url || '')
+    .replace(/^https?:\/\//i, '')
+    .replace(/\/+$/, '')
+    .toLowerCase();
+}
+
+function formatPrekindleTime(timesText) {
+  if (!timesText) return '8:00 PM';
+  const startMatch = timesText.match(/start\s+(\d{1,2}:\d{2}\s*(?:am|pm))/i);
+  const anyMatch = startMatch || timesText.match(/(\d{1,2}:\d{2}\s*(?:am|pm))/i);
+  if (!anyMatch) return '8:00 PM';
+  return anyMatch[1].replace(/\s*(am|pm)$/i, (_, ap) => ` ${ap.toUpperCase()}`);
+}
+
+/**
+ * Extracts Skipper's Smokehouse events from Prekindle's JSON-LD + HTML event cards
+ */
+function extractPrekindleEvents(html, venue) {
+  const results = [];
+  const cardTimesByUrl = new Map();
+
+  // Extract Doors/Start times from HTML event cards
+  const blocks = html.split(/<div[^>]*name=["']pk-eachevent["']/i).slice(1);
+  for (const block of blocks) {
+    const hrefMatch = block.match(/class=["']pk-title-link["'][^>]*href=["']([^"']+)["']/i);
+    const timesMatch = block.match(/class=["']pk-times["'][^>]*>[\s\S]*?<div[^>]*>([\s\S]*?)<\/div>/i);
+    if (hrefMatch && timesMatch) {
+      const timesText = decodeHtml(timesMatch[1]).replace(/\s+/g, ' ').trim();
+      cardTimesByUrl.set(normalizeEventUrlKey(hrefMatch[1]), timesText);
+    }
+  }
+
+  // Extract structured events from JSON-LD (has exact YYYY-MM-DD dates and ticket prices)
+  const scriptRegex = /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+  let match;
+  while ((match = scriptRegex.exec(html)) !== null) {
+    try {
+      const parsed = JSON.parse(match[1].trim());
+      const items = Array.isArray(parsed)
+        ? parsed
+        : parsed['@graph']
+        ? parsed['@graph']
+        : [parsed];
+
+      for (const item of items) {
+        const type = item['@type'] || '';
+        const isEvent =
+          type === 'Event' ||
+          type === 'MusicEvent' ||
+          (Array.isArray(type) && type.some(t => t.includes('Event')));
+        if (!isEvent || !item.name || !item.startDate) continue;
+
+        let isoDate = null;
+        if (/^\d{4}-\d{2}-\d{2}$/.test(String(item.startDate).trim())) {
+          isoDate = String(item.startDate).trim();
+        } else {
+          const dt = new Date(item.startDate);
+          if (!isNaN(dt.getTime())) isoDate = dt.toISOString().slice(0, 10);
+        }
+        if (!isoDate) continue;
+
+        const cleanUrl = item.url
+          ? String(item.url).replace(/^http:\/\//i, 'https://')
+          : 'https://www.prekindle.com/events/skippers-smokehouse';
+        const timesText = cardTimesByUrl.get(normalizeEventUrlKey(cleanUrl)) || '';
+        const timeStr = formatPrekindleTime(timesText);
+        const lowPrice = item.offers && (item.offers.lowPrice || item.offers.price);
+        const priceNote = lowPrice ? ` Tickets from $${lowPrice} via Prekindle.` : ' Tickets via Prekindle.';
+        const title = decodeHtml(item.name);
+
+        results.push({
+          id: `${venue.id}-${isoDate}-${slugify(title).slice(0, 24)}`,
+          title,
+          venueId: venue.id,
+          date: isoDate,
+          time: timeStr,
+          stage: 'Skipperdome',
+          description: timesText
+            ? `${timesText}.${priceNote}`
+            : `Live at Skipper's Smokehouse.${priceNote}`,
+          url: cleanUrl
+        });
+      }
+    } catch (_) {
+      // Ignore malformed JSON-LD blocks
+    }
+  }
+
+  return results;
+}
+
+function hasSimilarVenueEvent(eventMap, candidate) {
+  const candNorm = candidate.title
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const candFirstWord = candNorm.split(' ')[0];
+  for (const existing of eventMap.values()) {
+    if (existing.venueId !== candidate.venueId || existing.date !== candidate.date) continue;
+    const exNorm = existing.title
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (
+      exNorm === candNorm ||
+      exNorm.includes(candNorm) ||
+      candNorm.includes(exNorm) ||
+      (candFirstWord && candFirstWord.length >= 4 && exNorm.split(' ')[0] === candFirstWord)
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
 const COMEDY_EXTRA_FEEDS = {
   sidesplitters: [
     {
@@ -241,7 +394,7 @@ function matchVenueId(locationName, venues) {
     { id: 'ritzybor', keywords: ['ritz ybor', 'the ritz'] },
     { id: 'mahaffey', keywords: ['mahaffey'] },
     { id: 'yuengling', keywords: ['yuengling center'] },
-    { id: 'skippers', keywords: ["skipper's", 'skippers smokehouse'] },
+    { id: 'skippers', keywords: ["skipper's", 'skipper’s', 'skippers smokehouse', 'skipperdome'] },
     { id: 'tampatheatre', keywords: ['tampa theatre'] },
     { id: 'hardrock', keywords: ['hard rock'] },
     { id: 'brassmug', keywords: ['brass mug'] },
@@ -307,16 +460,15 @@ async function runScraper() {
     eventMap.set(key, ev);
   }
 
-  // 1. Scrape all 19 Direct Venue Pages
+  // 1. Scrape all Direct Venue Pages (+ dedicated ticketing feeds where venue HTML is blocked/JS-only)
   for (const venue of venues) {
     const html = await fetchHtml(venue.url, venue.name);
-    if (!html) continue;
-    const events = extractJsonLdEvents(html, venue);
-    if (venue.id === 'newworld') {
+    const events = html ? extractJsonLdEvents(html, venue) : [];
+    if (html && venue.id === 'newworld') {
       events.push(...extractNewWorldPopmenuEvents(html, venue));
     }
     if (venue.id === 'orpheum') {
-      events.push(...extractOrpheumEvents(html, venue.url));
+      if (html) events.push(...extractOrpheumEvents(html, venue.url));
       // Also scrape The Orpheum's dedicated Eventbrite Organizer page, JamBase venue page, and promoter feeds
       for (const feed of ORPHEUM_TICKETING_FEEDS) {
         const feedHtml = await fetchHtml(feed.url, feed.name);
@@ -328,6 +480,25 @@ async function runScraper() {
           );
           events.push(...feedJsonLd, ...feedEb);
         }
+      }
+    }
+    if (venue.id === 'skippers') {
+      // Skipper's Smokehouse homepage blocks automated fetches (403); pull from official Prekindle box office + JamBase
+      for (const feed of SKIPPERS_TICKETING_FEEDS) {
+        const feedHtml = await fetchHtml(feed.url, feed.name);
+        if (!feedHtml) continue;
+        let feedEvents = [];
+        if (feed.type === 'prekindle') {
+          feedEvents = extractPrekindleEvents(feedHtml, venue);
+        } else {
+          feedEvents = extractJsonLdEvents(feedHtml, venue).map(ev => ({
+            ...ev,
+            title: ev.title.replace(/\s*-\s*Tampa\s*-\s*Skipper['’]?s\s+Smokehouse.*$/i, '').trim(),
+            stage: 'Skipperdome'
+          }));
+        }
+        console.log(`  [+] Extracted ${feedEvents.length} event(s) from ${feed.name}`);
+        events.push(...feedEvents);
       }
     }
     if (COMEDY_EXTRA_FEEDS[venue.id]) {
@@ -343,7 +514,9 @@ async function runScraper() {
     console.log(`  [+] Extracted ${events.length} structured event(s) from ${venue.name}`);
     for (const ev of events) {
       const key = `${ev.venueId}::${ev.date}::${ev.title.toLowerCase().slice(0, 22)}`;
-      if (!eventMap.has(key)) eventMap.set(key, ev);
+      if (!eventMap.has(key) && !hasSimilarVenueEvent(eventMap, ev)) {
+        eventMap.set(key, ev);
+      }
     }
   }
 
@@ -359,8 +532,13 @@ async function runScraper() {
     console.log(`  [+] Extracted ${rawEvents.length} regional event(s) from ${agg.name}`);
     for (const ev of rawEvents) {
       ev.venueId = matchVenueId(ev.stage, venues);
+      if (agg.url.includes('jambase.com')) {
+        ev.title = ev.title.replace(/\s*-\s*[^-]+-\s*[^-]+-\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2},\s*\d{4}$/i, '').trim();
+      }
       const key = `${ev.venueId}::${ev.date}::${ev.title.toLowerCase().slice(0, 22)}`;
-      if (!eventMap.has(key)) eventMap.set(key, ev);
+      if (!eventMap.has(key) && !hasSimilarVenueEvent(eventMap, ev)) {
+        eventMap.set(key, ev);
+      }
     }
   }
 

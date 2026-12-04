@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-04T18:34:42.077Z",
+  "lastUpdated": "2026-12-04T21:20:09.564Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -2351,6 +2351,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/for-king-country/"
     },
     {
+      "id": "fergs-2026-11-30-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-11-30",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-11-30/"
+    },
+    {
       "id": "newworld-2026-12-01",
       "title": "Sips and Trips Winter Edition (Live Music & Adventure Series)",
       "venueId": "newworld",
@@ -2439,6 +2449,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "New World Tampa",
       "description": "Jacoozy at New World Tampa on Dec 2, 2026",
       "url": "https://www.jambase.com/show/jacoozy-new-world-tampa-20261202"
+    },
+    {
+      "id": "fergs-2026-12-02-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-02",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-02/"
+    },
+    {
+      "id": "fergs-2026-12-02-night-market",
+      "title": "Night Market",
+      "venueId": "fergs",
+      "date": "2026-12-02",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/night-market-4/"
     },
     {
       "id": "newworld-2026-12-03",
@@ -2609,6 +2639,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Jannus Live",
       "description": "The Original Wailers at Jannus Live on Dec 3, 2026",
       "url": "https://www.jambase.com/show/the-original-wailers-jannus-live-20261203"
+    },
+    {
+      "id": "fergs-2026-12-03-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-03",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-03/"
     },
     {
       "id": "orpheum-2026-12-04",
@@ -2869,6 +2909,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "SandBar Tiki & Grille",
       "description": "Phenomenal Animal at SandBar Tiki & Grille on Dec 4, 2026",
       "url": "https://www.jambase.com/show/phenomenal-animal-sandbar-tiki-grille-20261204"
+    },
+    {
+      "id": "fergs-2026-12-04-lou-gramm-voice-of-forei",
+      "title": "Lou Gramm voice of Foreigner Concert",
+      "venueId": "fergs",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/lou-gramm-the-original-fergs-pavilion-tickets/14205944&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/lou-gramm-voice-of-foreigner-concert/"
+    },
+    {
+      "id": "fergs-2026-12-04-the-fulcos",
+      "title": "The Fulcos",
+      "venueId": "fergs",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/the-fulcos-13/"
+    },
+    {
+      "id": "yuengling-2026-12-04-south-florida-women-8217",
+      "title": "South Florida Women's Basketball vs. Morgan St",
+      "venueId": "yuengling",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-morgan-st/"
     },
     {
       "id": "orpheum-2026-12-05",
@@ -3341,6 +3411,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-07/"
     },
     {
+      "id": "fergs-2026-12-07-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-07/"
+    },
+    {
+      "id": "benchmark-2026-12-07-tampa-bay-lightning-vs-c",
+      "title": "Tampa Bay Lightning vs. Columbus Blue Jackets",
+      "venueId": "benchmark",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-columbus-blue-jackets/"
+    },
+    {
       "id": "orpheum-2026-12-08",
       "title": "The Casualties (People Over Power Tour) w/ Bullshit Detector",
       "venueId": "orpheum",
@@ -3441,6 +3531,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/paralandra-jessies-lounge-20261208"
     },
     {
+      "id": "fergs-2026-12-08-crownz-trio",
+      "title": "Crownz Trio",
+      "venueId": "fergs",
+      "date": "2026-12-08",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/crownz-trio-2/"
+    },
+    {
       "id": "orpheum-2026-12-09",
       "title": "Summer Hoop ('Self Disrespect' EP Release Show)",
       "venueId": "orpheum",
@@ -3539,6 +3639,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Jessie's Lounge",
       "description": "Mushroomhead at Jessie's Lounge on Dec 9, 2026",
       "url": "https://www.jambase.com/show/mushroomhead-jessies-lounge-20261209"
+    },
+    {
+      "id": "fergs-2026-12-09-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-09",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-09/"
+    },
+    {
+      "id": "fergs-2026-12-09-micro-wrestling",
+      "title": "Micro Wrestling",
+      "venueId": "fergs",
+      "date": "2026-12-09",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/micro-wrestling-11-fergs-pavilion-tickets/14259834&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/micro-wrestling-5/"
+    },
+    {
+      "id": "yuengling-2026-12-09-south-florida-men-8217-s",
+      "title": "South Florida Men's Basketball vs. Jacksonville",
+      "venueId": "yuengling",
+      "date": "2026-12-09",
+      "time": "7:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-jacksonville/"
     },
     {
       "id": "orpheum-2026-12-10",
@@ -3689,6 +3819,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/thursday-night-football/2026-12-10/"
+    },
+    {
+      "id": "fergs-2026-12-10-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-10/"
+    },
+    {
+      "id": "benchmark-2026-12-10-tampa-bay-lightning-vs-b",
+      "title": "Tampa Bay Lightning vs. Boston Bruins",
+      "venueId": "benchmark",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-boston-bruins/"
     },
     {
       "id": "orpheum-2026-12-11",
@@ -3941,14 +4091,14 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/treehouse-bayboro-brewing-co-20261211"
     },
     {
-      "id": "localbreweries-2026-12-11-brock-butler-tampa-skipp",
-      "title": "Brock Butler - Tampa - Skipper's Smokehouse - Dec 11, 2026",
+      "id": "skippers-2026-12-11-brock-butler-of-perpetua",
+      "title": "Brock Butler of Perpetual Groove & Dr. Bacon",
       "venueId": "skippers",
       "date": "2026-12-11",
-      "time": "3:00 PM",
-      "stage": "Skipper's Smokehouse",
-      "description": "Brock Butler at Skipper's Smokehouse on Dec 11, 2026",
-      "url": "https://www.jambase.com/show/brock-butler-skippers-smokehouse-20261211"
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $15.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/38529-brock-butler-of-perpetual-groove-and-doctor-bacon-tampa"
     },
     {
       "id": "localbreweries-2026-12-11-vienna-light-orchestra-s",
@@ -4271,6 +4421,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-14/"
     },
     {
+      "id": "fergs-2026-12-14-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-14",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-14/"
+    },
+    {
       "id": "newworld-2026-12-15",
       "title": "Rickshaw Billie's Burger Patrol",
       "venueId": "newworld",
@@ -4331,6 +4491,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/closed-for-employee-holiday-party/"
     },
     {
+      "id": "yuengling-2026-12-15-south-florida-women-8217",
+      "title": "South Florida Women's Basketball vs. Longwood",
+      "venueId": "yuengling",
+      "date": "2026-12-15",
+      "time": "7:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-longwood/"
+    },
+    {
       "id": "sidesplitters-2026-12-16-mailman",
       "title": "That 1 Mailman (Special Event)",
       "venueId": "sidesplitters",
@@ -4359,6 +4529,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Yuengling Center",
       "description": "Live performance at Yuengling Center.",
       "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-longwood/"
+    },
+    {
+      "id": "fergs-2026-12-16-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-16",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-16/"
     },
     {
       "id": "sidesplitters-2026-12-17-brittany",
@@ -4419,6 +4599,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Yuengling Center",
       "description": "Live performance at Yuengling Center.",
       "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-alabama/"
+    },
+    {
+      "id": "fergs-2026-12-17-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-17",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-17/"
+    },
+    {
+      "id": "fergs-2026-12-17-crossfire-creek",
+      "title": "Crossfire Creek",
+      "venueId": "fergs",
+      "date": "2026-12-17",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/crossfire-creek-9/"
+    },
+    {
+      "id": "benchmark-2026-12-17-tampa-bay-lightning-vs-c",
+      "title": "Tampa Bay Lightning vs. Calgary Flames",
+      "venueId": "benchmark",
+      "date": "2026-12-17",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-calgary-flames/"
     },
     {
       "id": "orpheum-2026-12-18",
@@ -4569,6 +4779,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/crossfire-creek-9/"
+    },
+    {
+      "id": "fergs-2026-12-18-pitch-a-friend",
+      "title": "Pitch a Friend",
+      "venueId": "fergs",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/pitch-a-friend-5/"
     },
     {
       "id": "skippers-2026-12-19",
@@ -4811,6 +5031,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-21/"
     },
     {
+      "id": "fergs-2026-12-21-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-21",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-21/"
+    },
+    {
       "id": "fergs-2026-12-22-trivia",
       "title": "Trivia",
       "venueId": "fergs",
@@ -4821,6 +5051,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/trivia/2026-12-21/"
     },
     {
+      "id": "benchmark-2026-12-22-tampa-bay-lightning-vs-s",
+      "title": "Tampa Bay Lightning vs. St. Louis Blues",
+      "venueId": "benchmark",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-st-louis-blues/"
+    },
+    {
       "id": "benchmark-2026-12-23-tampa-bay-lightning-vs-s",
       "title": "Tampa Bay Lightning vs. St. Louis Blues",
       "venueId": "benchmark",
@@ -4829,6 +5069,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-st-louis-blues/"
+    },
+    {
+      "id": "fergs-2026-12-23-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-23",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-23/"
     },
     {
       "id": "fergs-2026-12-24-open-jam-mic-night",
@@ -4849,6 +5099,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/thursday-night-football/2026-12-24/"
+    },
+    {
+      "id": "fergs-2026-12-24-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-24",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-24/"
     },
     {
       "id": "fergs-2026-12-25-trivia-night",
@@ -4909,6 +5169,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Clearwater Beach",
       "description": "Post-Christmas showcase featuring top Tampa Bay heavy-hitting comics.",
       "url": "https://clearwatercomedyclub.com/"
+    },
+    {
+      "id": "benchmark-2026-12-26-jim-gaffigan",
+      "title": "Jim Gaffigan",
+      "venueId": "benchmark",
+      "date": "2026-12-26",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/gaffigan-2026/"
     },
     {
       "id": "hardrock-2026-12-27",
@@ -4981,6 +5251,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/monday-night-football/2026-12-28/"
     },
     {
+      "id": "fergs-2026-12-28-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2026-12-28",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2026-12-28/"
+    },
+    {
       "id": "fergs-2026-12-29",
       "title": "Sevendust",
       "venueId": "fergs",
@@ -5011,6 +5291,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/trivia/2026-12-28/"
     },
     {
+      "id": "benchmark-2026-12-29-tampa-bay-lightning-vs-n",
+      "title": "Tampa Bay Lightning vs. Nashville Predators",
+      "venueId": "benchmark",
+      "date": "2026-12-29",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-nashville-predators-2/"
+    },
+    {
       "id": "benchmark-2026-12-30-tampa-bay-lightning-vs-n",
       "title": "Tampa Bay Lightning vs. Nashville Predators",
       "venueId": "benchmark",
@@ -5029,6 +5319,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "&lt;p&gt;https://www.ticketweb.com/event/sevendust-fergs-pavilion-tickets/14364724&lt;/p&gt;\\n",
       "url": "https://fergssportsbar.com/event/sevendust-concert/"
+    },
+    {
+      "id": "fergs-2026-12-30-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2026-12-30",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-30/"
     },
     {
       "id": "hardrock-2026-12-31",
@@ -5111,6 +5411,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.eventbrite.com/e/emo-night-new-years-eve-tickets-2005946554142?aff=odwdwdspacecraft"
     },
     {
+      "id": "fergs-2026-12-31-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2026-12-31",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2026-12-31/"
+    },
+    {
+      "id": "fergs-2026-12-31-new-years-eve-party-in-t",
+      "title": "New Years Eve Party in the Clubhouse",
+      "venueId": "fergs",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;VIP options available&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/new-years-eve-party-in-the-clubhouse/"
+    },
+    {
       "id": "newworld-2027-01-01",
       "title": "Sawyer Hill",
       "venueId": "newworld",
@@ -5169,6 +5489,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite)",
       "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
       "url": "https://www.eventbrite.com/e/cold-steel-tickets-2002091841593?aff=odwdwdspacecraft"
+    },
+    {
+      "id": "benchmark-2027-01-02-tampa-bay-lightning-vs-b",
+      "title": "Tampa Bay Lightning vs. Buffalo Sabres",
+      "venueId": "benchmark",
+      "date": "2027-01-02",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-buffalo-sabres-2/"
     },
     {
       "id": "fergs-2027-01-03-miller-lite-challenge",
@@ -5321,6 +5651,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.newworldtampa.com/events/modele-vazum-and-the-night-fallen"
     },
     {
+      "id": "skippers-2027-01-15-carbon-leaf",
+      "title": "Carbon Leaf",
+      "venueId": "skippers",
+      "date": "2027-01-15",
+      "time": "7:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 6:00pm, Start 7:00pm. Tickets from $25.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/48217-carbon-leaf-tampa"
+    },
+    {
       "id": "orpheum-2027-01-16",
       "title": "Emo Night Brooklyn",
       "venueId": "orpheum",
@@ -5421,6 +5761,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.rutheckerdhall.com/the-baycare-sound"
     },
     {
+      "id": "skippers-2027-01-24-james-mcmurtry-betty-soo",
+      "title": "James McMurtry + Betty Soo",
+      "venueId": "skippers",
+      "date": "2027-01-24",
+      "time": "7:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 6:00pm, Start 7:00pm. Tickets from $25.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/31541-james-mcmurtry-and-betty-soo-tampa"
+    },
+    {
+      "id": "skippers-2027-01-28-danielle-nicole",
+      "title": "Danielle Nicole",
+      "venueId": "skippers",
+      "date": "2027-01-28",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $20.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/18678-danielle-nicole-tampa"
+    },
+    {
       "id": "orpheum-2027-01-29",
       "title": "Puzzle w/ 3l3d3p",
       "venueId": "orpheum",
@@ -5439,6 +5799,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Jannus Courtyard",
       "description": "Singer-songwriter and producer Chelsea Cutler live at Jannus Live.",
       "url": "https://www.jannuslive.com/"
+    },
+    {
+      "id": "skippers-2027-01-29-silverada",
+      "title": "SILVERADA",
+      "venueId": "skippers",
+      "date": "2027-01-29",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $20.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/12815-silverada-tampa"
     },
     {
       "id": "jannus-2027-01-31",
@@ -5581,6 +5951,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.rutheckerdhall.com/events"
     },
     {
+      "id": "skippers-2027-02-13-cowboy-mouth",
+      "title": "Cowboy Mouth",
+      "venueId": "skippers",
+      "date": "2027-02-13",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $30.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/82536-cowboy-mouth-tampa"
+    },
+    {
       "id": "rutheckerd-2027-02-16",
       "title": "Foreigner: The Hits Unplugged",
       "venueId": "rutheckerd",
@@ -5651,6 +6031,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jannuslive.com/"
     },
     {
+      "id": "skippers-2027-02-20-the-filthy-heathens",
+      "title": "The Filthy Heathens",
+      "venueId": "skippers",
+      "date": "2027-02-20",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $15.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/44221-the-filthy-heathens-tampa"
+    },
+    {
       "id": "orpheum-2027-02-24",
       "title": "Johnnie Guilbert",
       "venueId": "orpheum",
@@ -5701,6 +6091,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.rutheckerdhall.com/the-baycare-sound"
     },
     {
+      "id": "skippers-2027-03-05-clownvis-the-rumours",
+      "title": "Clownvis + The Rumours",
+      "venueId": "skippers",
+      "date": "2027-03-05",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $15.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/89128-clownvis-and-the-rumours-tampa"
+    },
+    {
+      "id": "skippers-2027-03-06-southern-culture-on-the-",
+      "title": "Southern Culture on the Skids",
+      "venueId": "skippers",
+      "date": "2027-03-06",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $25.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/71278-southern-culture-on-the-skids-tampa"
+    },
+    {
       "id": "orpheum-2027-03-13",
       "title": "An Evening with VNV Nation",
       "venueId": "orpheum",
@@ -5739,6 +6149,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite / StubHub)",
       "description": "Alternative artist Jared Benjamin brings the Icarus 2 Close To The Sun Tour to Tampa.",
       "url": "https://www.eventbrite.com/o/the-orpheum-177101558255"
+    },
+    {
+      "id": "skippers-2027-04-04-north-mississippi-allsta",
+      "title": "North Mississippi Allstars",
+      "venueId": "skippers",
+      "date": "2027-04-04",
+      "time": "7:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 6:00pm, Start 7:00pm. Tickets from $30.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/59536-north-mississippi-allstars-tampa"
     },
     {
       "id": "orpheum-2027-04-07",
