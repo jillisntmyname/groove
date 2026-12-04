@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0b0e17" />
+  <meta name="theme-color" content="#ffffff" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="TB Music" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32" />
@@ -19,6 +19,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Subtle Falling Snowflakes Layer -->
+  <div id="snowfall" class="snowfall" aria-hidden="true"></div>
+
   <!-- Sticky Top Header -->
   <header class="site-header">
     <div class="header-inner">
@@ -76,6 +79,29 @@
         <button type="button" data-quick="clearwater" class="quick-pill">Clearwater</button>
         <button type="button" data-quick="free" class="quick-pill">✨ Free / Open Mic</button>
       </div>
+    </div>
+    <!-- Twinkling Christmas Lights Garland -->
+    <div class="christmas-lights" aria-hidden="true">
+      <span class="bulb bulb-red"></span>
+      <span class="bulb bulb-green"></span>
+      <span class="bulb bulb-gold"></span>
+      <span class="bulb bulb-ice"></span>
+      <span class="bulb bulb-red"></span>
+      <span class="bulb bulb-green"></span>
+      <span class="bulb bulb-gold"></span>
+      <span class="bulb bulb-ice"></span>
+      <span class="bulb bulb-red"></span>
+      <span class="bulb bulb-green"></span>
+      <span class="bulb bulb-gold"></span>
+      <span class="bulb bulb-ice"></span>
+      <span class="bulb bulb-red"></span>
+      <span class="bulb bulb-green"></span>
+      <span class="bulb bulb-gold"></span>
+      <span class="bulb bulb-ice"></span>
+      <span class="bulb bulb-red"></span>
+      <span class="bulb bulb-green"></span>
+      <span class="bulb bulb-gold"></span>
+      <span class="bulb bulb-ice"></span>
     </div>
   </header>
 
@@ -224,6 +250,122 @@
       </div>
     </div>
   </div>
+
+  <!-- Jamming Christmas Snowman Widget -->
+  <aside id="jammingSnowman" class="jamming-snowman" aria-label="Jamming Snowman">
+    <div id="snowmanBubble" class="snowman-bubble" role="status" aria-live="polite">Rockin' around Tampa Bay! 🎸❄️</div>
+    <button type="button" id="snowmanJamBtn" class="snowman-stage-btn" title="Click to make Frosty jam harder!">
+      <span class="music-notes" aria-hidden="true">
+        <span class="note note-1">♪</span>
+        <span class="note note-2">♫</span>
+        <span class="note note-3">♬</span>
+        <span class="note note-4">♪</span>
+      </span>
+      <svg class="snowman-svg" viewBox="0 0 150 165" width="122" height="134" role="img" aria-label="Snowman wearing headphones and playing electric guitar">
+        <defs>
+          <radialGradient id="snowBallGrad" cx="35%" cy="30%" r="70%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="72%" stop-color="#f1f5f9" />
+            <stop offset="100%" stop-color="#cbd5e1" />
+          </radialGradient>
+          <linearGradient id="guitarBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ef4444" />
+            <stop offset="100%" stop-color="#991b1b" />
+          </linearGradient>
+          <filter id="snowShadow" x="-15%" y="-10%" width="130%" height="130%">
+            <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.14" />
+          </filter>
+        </defs>
+
+        <!-- Snowy stage mound -->
+        <ellipse cx="75" cy="152" rx="56" ry="11" fill="#e2e8f0" />
+        <ellipse cx="75" cy="150" rx="50" ry="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+
+        <!-- Whole bouncing snowman body -->
+        <g class="snowman-body" filter="url(#snowShadow)">
+          <!-- Bottom snowball -->
+          <circle cx="75" cy="121" r="29" fill="url(#snowBallGrad)" stroke="#cbd5e1" stroke-width="1.5" />
+
+          <!-- Middle torso -->
+          <g class="snowman-torso">
+            <circle cx="75" cy="84" r="22" fill="url(#snowBallGrad)" stroke="#cbd5e1" stroke-width="1.5" />
+            <!-- Coal buttons -->
+            <circle cx="75" cy="79" r="2.6" fill="#1e293b" />
+            <circle cx="75" cy="89" r="2.6" fill="#1e293b" />
+            <circle cx="75" cy="99" r="2.6" fill="#1e293b" />
+
+            <!-- Back stick arm (fretting hand) -->
+            <g class="snowman-arm-left">
+              <path d="M56 80 L34 74 L26 68" stroke="#78350f" stroke-width="4" stroke-linecap="round" fill="none" />
+              <path d="M34 74 L28 79" stroke="#78350f" stroke-width="3" stroke-linecap="round" fill="none" />
+            </g>
+
+            <!-- Festive Red & Green Scarf -->
+            <path d="M57 65 Q75 73 93 65 Q95 70 91 73 Q75 80 59 73 Q55 70 57 65 Z" fill="#c81e3a" />
+            <path d="M64 68 L67 74 M75 70 L75 76 M86 68 L83 74" stroke="#15803d" stroke-width="2.5" stroke-linecap="round" />
+            <g class="snowman-scarf-tail">
+              <path d="M84 71 Q98 76 105 89 L97 92 Q90 82 81 76 Z" fill="#c81e3a" />
+              <path d="M89 77 L95 80 M94 83 L100 86" stroke="#15803d" stroke-width="2.2" stroke-linecap="round" />
+            </g>
+
+            <!-- Electric Guitar strapped across chest -->
+            <g class="snowman-guitar">
+              <!-- Guitar neck & headstock -->
+              <line x1="25" y1="69" x2="72" y2="91" stroke="#b45309" stroke-width="5" stroke-linecap="round" />
+              <line x1="25" y1="69" x2="72" y2="91" stroke="#fef3c7" stroke-width="1.2" stroke-dasharray="3 3" />
+              <polygon points="18,62 29,66 25,74 15,69" fill="#c81e3a" stroke="#7f1d1d" stroke-width="1" />
+              <!-- Guitar body -->
+              <path d="M68 82 C78 76 92 81 95 92 C98 103 87 112 75 108 C65 105 60 95 64 87 Z" fill="url(#guitarBodyGrad)" stroke="#7f1d1d" stroke-width="1.4" />
+              <!-- Pickguard & pickup -->
+              <ellipse cx="78" cy="95" rx="7" ry="5" transform="rotate(24 78 95)" fill="#ffffff" opacity="0.92" />
+              <rect x="69" y="88" width="9" height="3.2" rx="1.2" transform="rotate(24 73 89)" fill="#f59e0b" />
+              <circle cx="84" cy="100" r="1.6" fill="#fbbf24" />
+              <circle cx="88" cy="97" r="1.6" fill="#fbbf24" />
+            </g>
+
+            <!-- Front strumming stick arm -->
+            <g class="snowman-arm-right">
+              <path d="M93 80 L105 90 L86 95" stroke="#78350f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              <path d="M86 95 L81 92" stroke="#78350f" stroke-width="2.6" stroke-linecap="round" fill="none" />
+            </g>
+          </g>
+
+          <!-- Bobbing Head with Headphones & Santa Beanie -->
+          <g class="snowman-head">
+            <circle cx="75" cy="50" r="17" fill="url(#snowBallGrad)" stroke="#cbd5e1" stroke-width="1.5" />
+
+            <!-- Rosy winter cheeks -->
+            <circle cx="64" cy="53" r="3" fill="#fda4af" opacity="0.7" />
+            <circle cx="86" cy="53" r="3" fill="#fda4af" opacity="0.7" />
+
+            <!-- Cool groovy sunglasses -->
+            <rect x="62" y="43" width="11" height="7" rx="2.5" fill="#0f172a" />
+            <rect x="77" y="43" width="11" height="7" rx="2.5" fill="#0f172a" />
+            <line x1="73" y1="46" x2="77" y2="46" stroke="#0f172a" stroke-width="2" />
+            <line x1="64" y1="45" x2="68" y2="45" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" />
+            <line x1="79" y1="45" x2="83" y2="45" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" />
+
+            <!-- Carrot nose -->
+            <polygon points="75,50 89,53 75,55" fill="#f97316" stroke="#ea580c" stroke-width="0.7" />
+
+            <!-- Big happy jamming grin -->
+            <path d="M67 58 Q75 64 83 58" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" fill="none" />
+
+            <!-- Santa Hat -->
+            <path d="M58 39 Q69 14 95 25 Q86 30 92 38 Z" fill="#c81e3a" />
+            <rect x="56" y="35" width="38" height="7" rx="3.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+            <circle cx="96" cy="25" r="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+
+            <!-- Over-ear Studio Headphones -->
+            <path d="M56 50 C54 27 96 27 94 50" fill="none" stroke="#15803d" stroke-width="4.2" stroke-linecap="round" />
+            <rect x="51" y="44" width="7.5" height="14" rx="3.5" fill="#c81e3a" stroke="#f59e0b" stroke-width="1.5" />
+            <rect x="91.5" y="44" width="7.5" height="14" rx="3.5" fill="#c81e3a" stroke="#f59e0b" stroke-width="1.5" />
+          </g>
+        </g>
+      </svg>
+    </button>
+    <button type="button" id="snowmanHideBtn" class="snowman-hide-btn" title="Hide or show jamming snowman" aria-label="Minimize snowman">✕</button>
+  </aside>
 
   <script src="events-data.js"></script>
   <script src="app.js"></script>

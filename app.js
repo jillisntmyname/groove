@@ -842,7 +842,65 @@
     if (e.key === 'Escape') closeEventModal();
   });
 
+  function initChristmasTheme() {
+    // 1. Subtle gentle snowfall
+    const snowfallEl = document.getElementById('snowfall');
+    if (snowfallEl && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const flakes = ['❄', '❅', '❆', '•'];
+      const count = window.innerWidth < 768 ? 16 : 26;
+      const frag = document.createDocumentFragment();
+      for (let i = 0; i < count; i++) {
+        const flake = document.createElement('span');
+        flake.className = 'snowflake';
+        flake.textContent = flakes[i % flakes.length];
+        flake.style.left = `${(i * (100 / count) + Math.random() * 4).toFixed(2)}%`;
+        flake.style.fontSize = `${(0.55 + Math.random() * 0.7).toFixed(2)}rem`;
+        flake.style.opacity = (0.3 + Math.random() * 0.4).toFixed(2);
+        flake.style.animationDuration = `${(9 + Math.random() * 11).toFixed(2)}s`;
+        flake.style.animationDelay = `${(-Math.random() * 18).toFixed(2)}s`;
+        frag.appendChild(flake);
+      }
+      snowfallEl.appendChild(frag);
+    }
+
+    // 2. Interactive Jamming Snowman
+    const snowmanWrap = document.getElementById('jammingSnowman');
+    const snowmanBtn = document.getElementById('snowmanJamBtn');
+    const snowmanBubble = document.getElementById('snowmanBubble');
+    const snowmanHideBtn = document.getElementById('snowmanHideBtn');
+    if (!snowmanWrap || !snowmanBtn) return;
+
+    const quips = [
+      "Rockin' around Tampa Bay! 🎸❄️",
+      'Ho Ho Groove! ⛄🎵',
+      'Jingle Bell Jam! 🎶🎄',
+      'Catch a show under the oaks! 🎸✨',
+      'Frosty shreds live in Tampa! 🎧🔥'
+    ];
+    let quipIdx = 0;
+    let turboTimer = null;
+
+    snowmanBtn.addEventListener('click', () => {
+      quipIdx = (quipIdx + 1) % quips.length;
+      if (snowmanBubble) snowmanBubble.textContent = quips[quipIdx];
+      snowmanWrap.classList.add('turbo-jam', 'show-bubble');
+      clearTimeout(turboTimer);
+      turboTimer = setTimeout(() => {
+        snowmanWrap.classList.remove('turbo-jam', 'show-bubble');
+      }, 3600);
+    });
+
+    if (snowmanHideBtn) {
+      snowmanHideBtn.addEventListener('click', () => {
+        const minimized = snowmanWrap.classList.toggle('minimized');
+        snowmanHideBtn.textContent = minimized ? '⛄ Jam' : '✕';
+        snowmanHideBtn.setAttribute('aria-label', minimized ? 'Show jamming snowman' : 'Minimize snowman');
+      });
+    }
+  }
+
   // Initial render
+  initChristmasTheme();
   renderAggregators();
   renderAll();
 })();

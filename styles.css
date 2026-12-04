@@ -1,22 +1,23 @@
 :root {
-  --bg-primary: #0b0e17;
-  --bg-secondary: #131826;
-  --bg-card: #181f32;
-  --bg-card-hover: #1f2942;
-  --bg-elevated: #222c46;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #f8fafc;
+  --bg-card-hover: #f1f5f9;
+  --bg-elevated: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
   --text-muted: #64748b;
-  --border-color: rgba(148, 163, 184, 0.14);
-  --border-highlight: rgba(99, 102, 241, 0.45);
-  --accent-primary: #6366f1;
-  --accent-secondary: #8b5cf6;
-  --accent-glow: rgba(99, 102, 241, 0.25);
-  --today-ring: #f59e0b;
+  --border-color: rgba(15, 23, 42, 0.1);
+  --border-highlight: rgba(200, 30, 58, 0.42);
+  --accent-primary: #c81e3a;
+  --accent-secondary: #15803d;
+  --accent-gold: #d97706;
+  --accent-glow: rgba(200, 30, 58, 0.2);
+  --today-ring: #c81e3a;
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
-  --shadow-lg: 0 12px 32px -4px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 12px 30px -8px rgba(15, 23, 42, 0.1), 0 4px 12px -4px rgba(15, 23, 42, 0.05);
 }
 
 * {
@@ -29,18 +30,19 @@
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   background-color: var(--bg-primary);
-  background-image: 
-    radial-gradient(circle at 12% 10%, rgba(99, 102, 241, 0.14), transparent 35%),
-    radial-gradient(circle at 88% 15%, rgba(236, 72, 153, 0.11), transparent 35%);
+  background-image:
+    radial-gradient(circle at 10% 8%, rgba(200, 30, 58, 0.06), transparent 34%),
+    radial-gradient(circle at 90% 10%, rgba(21, 128, 61, 0.07), transparent 36%),
+    radial-gradient(circle at 50% 0%, rgba(186, 230, 253, 0.25), transparent 45%);
   color: var(--text-primary);
   min-height: 100vh;
   line-height: 1.5;
-  padding-bottom: 4rem;
+  padding-bottom: 4.5rem;
 }
 
 /* Desktop Phone Simulator Mode (when toggled via "📱 Phone View" button) */
 body.phone-preview-mode {
-  background: #05070c;
+  background: #e2e8f0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -52,14 +54,15 @@ body.phone-preview-mode .site-header,
 body.phone-preview-mode .container {
   max-width: 430px !important;
   width: 100%;
-  border-left: 1px solid rgba(255, 255, 255, 0.15);
-  border-right: 1px solid rgba(255, 255, 255, 0.15);
+  border-left: 1px solid rgba(15, 23, 42, 0.12);
+  border-right: 1px solid rgba(15, 23, 42, 0.12);
+  background-color: var(--bg-primary);
 }
 
 body.phone-preview-mode .site-header {
   border-top-left-radius: 24px;
   border-top-right-radius: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-top: 1px solid rgba(15, 23, 42, 0.12);
 }
 
 body.phone-preview-mode .mobile-bottom-nav {
@@ -69,18 +72,19 @@ body.phone-preview-mode .mobile-bottom-nav {
   transform: translateX(-50%);
   border-bottom-left-radius: 20px;
   border-bottom-right-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(15, 23, 42, 0.12);
 }
 
 /* Header & Hero */
 .site-header {
-  border-bottom: 1px solid var(--border-color);
-  background: rgba(19, 24, 38, 0.9);
+  border-bottom: 1px solid rgba(200, 30, 58, 0.16);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   position: sticky;
   top: 0;
   z-index: 40;
+  box-shadow: 0 4px 20px -6px rgba(15, 23, 42, 0.08);
 }
 
 .header-inner {
@@ -272,11 +276,11 @@ body.phone-preview-mode .mobile-bottom-nav {
 
 .btn:hover {
   background: var(--bg-card-hover);
-  border-color: rgba(148, 163, 184, 0.35);
+  border-color: rgba(200, 30, 58, 0.35);
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  background: linear-gradient(135deg, var(--accent-primary), #e11d48);
   border-color: transparent;
   color: #fff;
 }
@@ -305,6 +309,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   border-radius: var(--radius-lg);
   padding: 1.1rem 1.25rem;
   margin-bottom: 1.25rem;
+  box-shadow: 0 4px 16px -6px rgba(15, 23, 42, 0.06);
 }
 
 .venues-panel-header {
@@ -458,7 +463,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   font-weight: 700;
   padding: 0.1rem 0.42rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(15, 23, 42, 0.07);
   color: var(--text-primary);
 }
 
@@ -472,8 +477,8 @@ body.phone-preview-mode .mobile-bottom-nav {
 }
 
 .venue-ext-link:hover {
-  background: rgba(255, 255, 255, 0.12);
-  color: #fff;
+  background: rgba(15, 23, 42, 0.08);
+  color: var(--accent-primary);
 }
 
 /* Calendar Toolbar */
@@ -597,13 +602,13 @@ body.phone-preview-mode .mobile-bottom-nav {
 }
 
 .day-cell.outside-month {
-  background: rgba(11, 14, 23, 0.55);
-  opacity: 0.42;
+  background: #f1f5f9;
+  opacity: 0.58;
 }
 
 .day-cell.today {
-  background: rgba(245, 158, 11, 0.06);
-  box-shadow: inset 0 0 0 1.5px var(--today-ring);
+  background: rgba(200, 30, 58, 0.045);
+  box-shadow: inset 0 0 0 2px var(--today-ring);
 }
 
 .day-header {
@@ -627,7 +632,7 @@ body.phone-preview-mode .mobile-bottom-nav {
 
 .day-cell.today .day-number {
   background: var(--today-ring);
-  color: #000;
+  color: #ffffff;
   font-weight: 800;
 }
 
@@ -682,7 +687,8 @@ body.phone-preview-mode .mobile-bottom-nav {
 
 .event-pill:hover {
   transform: translateY(-1px);
-  filter: brightness(1.18);
+  filter: brightness(0.96);
+  box-shadow: 0 3px 8px -2px rgba(15, 23, 42, 0.12);
 }
 
 .event-pill-venue {
@@ -690,7 +696,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
-  color: var(--ev-color);
+  color: color-mix(in srgb, var(--ev-color) 56%, #0f172a);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -740,7 +746,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   font-size: 0.75rem;
   font-weight: 700;
   color: var(--accent-primary);
-  background: rgba(99, 102, 241, 0.14);
+  background: rgba(200, 30, 58, 0.1);
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
 }
@@ -752,7 +758,7 @@ body.phone-preview-mode .mobile-bottom-nav {
 }
 
 .agenda-card {
-  background: var(--bg-card);
+  background: #ffffff;
   border: 1px solid var(--border-color);
   border-left: 4px solid var(--ev-color);
   border-radius: var(--radius-md);
@@ -761,6 +767,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   flex-direction: column;
   gap: 0.35rem;
   cursor: pointer;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
 }
 
 .agenda-card-top {
@@ -770,7 +777,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   gap: 0.5rem;
   font-size: 0.73rem;
   font-weight: 700;
-  color: var(--ev-color);
+  color: color-mix(in srgb, var(--ev-color) 56%, #0f172a);
 }
 
 .agenda-card-time {
@@ -857,7 +864,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   gap: 0.38rem;
   font-size: 0.74rem;
   font-weight: 700;
-  color: var(--ev-color);
+  color: color-mix(in srgb, var(--ev-color) 56%, #0f172a);
 }
 
 .list-event-title {
@@ -885,14 +892,15 @@ body.phone-preview-mode .mobile-bottom-nav {
   bottom: 0;
   left: 0;
   right: 0;
-  background: rgba(19, 24, 38, 0.95);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-top: 1px solid rgba(148, 163, 184, 0.2);
+  border-top: 1px solid rgba(15, 23, 42, 0.12);
   padding: 0.4rem 0.5rem calc(0.4rem + env(safe-area-inset-bottom, 0px));
   z-index: 60;
   justify-content: space-around;
   align-items: center;
+  box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.06);
 }
 
 .mobile-nav-item {
@@ -911,7 +919,7 @@ body.phone-preview-mode .mobile-bottom-nav {
 }
 
 .mobile-nav-item.active {
-  color: #fff;
+  color: var(--accent-primary);
 }
 
 .mobile-nav-item.active .nav-icon {
@@ -927,7 +935,7 @@ body.phone-preview-mode .mobile-bottom-nav {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(5, 8, 15, 0.78);
+  background: rgba(15, 23, 42, 0.48);
   backdrop-filter: blur(6px);
   display: none;
   align-items: center;
@@ -941,8 +949,8 @@ body.phone-preview-mode .mobile-bottom-nav {
 }
 
 .modal-card {
-  background: var(--bg-card);
-  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.12);
   border-radius: var(--radius-lg);
   max-width: 520px;
   width: 100%;
@@ -955,7 +963,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   display: none;
   width: 42px;
   height: 5px;
-  background: rgba(148, 163, 184, 0.35);
+  background: rgba(15, 23, 42, 0.2);
   border-radius: 999px;
   margin: 0 auto 0.85rem;
 }
@@ -964,7 +972,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   position: absolute;
   top: 1rem;
   right: 1rem;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(15, 23, 42, 0.06);
   border: none;
   color: var(--text-secondary);
   width: 34px;
@@ -975,8 +983,8 @@ body.phone-preview-mode .mobile-bottom-nav {
 }
 
 .modal-close:hover {
-  background: rgba(255, 255, 255, 0.16);
-  color: #fff;
+  background: rgba(200, 30, 58, 0.12);
+  color: var(--accent-primary);
 }
 
 .modal-venue-tag {
@@ -1022,9 +1030,9 @@ body.phone-preview-mode .mobile-bottom-nav {
 }
 
 .directions-link {
-  color: #38bdf8;
+  color: #0369a1;
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .directions-link:hover {
@@ -1192,7 +1200,7 @@ body.phone-preview-mode .mobile-bottom-nav {
   }
 
   .day-cell.mobile-selected {
-    background: rgba(99, 102, 241, 0.2);
+    background: rgba(200, 30, 58, 0.1);
     box-shadow: inset 0 0 0 2px var(--accent-primary);
   }
 
@@ -1289,7 +1297,7 @@ body.phone-preview-mode .day-cell {
   cursor: pointer;
 }
 body.phone-preview-mode .day-cell.mobile-selected {
-  background: rgba(99, 102, 241, 0.2);
+  background: rgba(200, 30, 58, 0.1);
   box-shadow: inset 0 0 0 2px var(--accent-primary);
 }
 body.phone-preview-mode .today-tag,
@@ -1302,4 +1310,394 @@ body.phone-preview-mode .mobile-day-dots {
 }
 body.phone-preview-mode .mobile-day-agenda {
   display: block;
+}
+
+
+/* =========================================================================
+   CHRISTMAS LIGHTS, SNOWFALL & JAMMING SNOWMAN
+   ========================================================================= */
+
+/* Ensure venue tag in modal is crisp on white */
+.modal-venue-tag {
+  filter: contrast(1.1) brightness(0.88);
+}
+
+/* Twinkling Christmas Lights String along Header Bottom */
+.christmas-lights {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 0 0.75rem;
+  height: 11px;
+  overflow: hidden;
+  pointer-events: none;
+  border-top: 1px dashed rgba(21, 128, 61, 0.28);
+  background: linear-gradient(90deg, rgba(200, 30, 58, 0.04), rgba(21, 128, 61, 0.04), rgba(200, 30, 58, 0.04));
+}
+
+.christmas-lights .bulb {
+  width: 7px;
+  height: 9px;
+  border-radius: 50% 50% 60% 60%;
+  margin-top: 1px;
+  position: relative;
+  animation: twinkleBulb 2.4s ease-in-out infinite;
+}
+
+.christmas-lights .bulb:nth-child(2n) {
+  animation-delay: 0.6s;
+}
+.christmas-lights .bulb:nth-child(3n) {
+  animation-delay: 1.2s;
+}
+.christmas-lights .bulb:nth-child(4n) {
+  animation-delay: 1.8s;
+}
+
+.christmas-lights .bulb-red {
+  background: #e11d48;
+  box-shadow: 0 1px 6px rgba(225, 29, 72, 0.55);
+}
+.christmas-lights .bulb-green {
+  background: #16a34a;
+  box-shadow: 0 1px 6px rgba(22, 163, 74, 0.55);
+}
+.christmas-lights .bulb-gold {
+  background: #f59e0b;
+  box-shadow: 0 1px 6px rgba(245, 158, 11, 0.6);
+}
+.christmas-lights .bulb-ice {
+  background: #0ea5e9;
+  box-shadow: 0 1px 6px rgba(14, 165, 233, 0.55);
+}
+
+@keyframes twinkleBulb {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+/* Subtle Falling Snowflakes */
+.snowfall {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 30;
+}
+
+.snowflake {
+  position: absolute;
+  top: -12px;
+  color: #93c5fd;
+  text-shadow: 0 0 4px rgba(255, 255, 255, 0.9);
+  user-select: none;
+  opacity: 0.55;
+  animation-name: snowFallDrift;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowFallDrift {
+  0% {
+    transform: translate3d(0, -10px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(18px, 50vh, 0) rotate(180deg);
+  }
+  100% {
+    transform: translate3d(-12px, 105vh, 0) rotate(360deg);
+  }
+}
+
+/* Jamming Snowman Floating Stage Widget */
+.jamming-snowman {
+  position: fixed;
+  right: 18px;
+  bottom: 14px;
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  pointer-events: none;
+}
+
+.jamming-snowman.minimized .snowman-stage-btn,
+.jamming-snowman.minimized .snowman-bubble {
+  display: none;
+}
+
+.snowman-bubble {
+  pointer-events: auto;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1.5px solid rgba(200, 30, 58, 0.25);
+  border-radius: 14px 14px 4px 14px;
+  padding: 0.36rem 0.7rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  box-shadow: 0 6px 18px -4px rgba(15, 23, 42, 0.14);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(6px) scale(0.95);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.jamming-snowman:hover .snowman-bubble,
+.jamming-snowman.show-bubble .snowman-bubble {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.snowman-stage-btn {
+  pointer-events: auto;
+  position: relative;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s ease;
+}
+
+.snowman-stage-btn:hover {
+  transform: scale(1.06);
+}
+
+.snowman-stage-btn:active {
+  transform: scale(0.98);
+}
+
+.snowman-hide-btn {
+  pointer-events: auto;
+  position: absolute;
+  top: 26px;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text-secondary);
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+  opacity: 0.75;
+  transition: opacity 0.15s, background 0.15s, color 0.15s;
+}
+
+.snowman-hide-btn:hover {
+  opacity: 1;
+  background: #c81e3a;
+  color: #ffffff;
+  border-color: #c81e3a;
+}
+
+.jamming-snowman.minimized .snowman-hide-btn {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  opacity: 1;
+}
+
+/* Snowman SVG Groove Animations */
+.snowman-body {
+  transform-origin: 75px 148px;
+  animation: snowmanGroove 1.1s ease-in-out infinite;
+}
+
+.snowman-head {
+  transform-origin: 75px 65px;
+  animation: snowmanHeadBob 0.55s ease-in-out infinite;
+}
+
+.snowman-arm-right {
+  transform-origin: 93px 80px;
+  animation: snowmanStrum 0.36s ease-in-out infinite;
+}
+
+.snowman-guitar {
+  transform-origin: 75px 95px;
+  animation: guitarRock 1.1s ease-in-out infinite;
+}
+
+.snowman-scarf-tail {
+  transform-origin: 84px 72px;
+  animation: scarfFlutter 1.1s ease-in-out infinite;
+}
+
+/* Turbo Jam Mode (when user clicks the snowman!) */
+.jamming-snowman.turbo-jam .snowman-body {
+  animation-duration: 0.52s;
+}
+.jamming-snowman.turbo-jam .snowman-head {
+  animation-duration: 0.28s;
+}
+.jamming-snowman.turbo-jam .snowman-arm-right {
+  animation-duration: 0.18s;
+}
+.jamming-snowman.turbo-jam .snowman-guitar {
+  animation-duration: 0.52s;
+}
+.jamming-snowman.turbo-jam .note {
+  animation-duration: 1.2s;
+}
+
+@keyframes snowmanGroove {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg) scaleY(1);
+  }
+  25% {
+    transform: translateY(-4px) rotate(0deg) scaleY(1.03);
+  }
+  50% {
+    transform: translateY(0) rotate(3deg) scaleY(0.98);
+  }
+  75% {
+    transform: translateY(-4px) rotate(0deg) scaleY(1.03);
+  }
+}
+
+@keyframes snowmanHeadBob {
+  0%, 100% {
+    transform: rotate(-6deg) translateY(0);
+  }
+  50% {
+    transform: rotate(7deg) translateY(2.5px);
+  }
+}
+
+@keyframes snowmanStrum {
+  0%, 100% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(12deg);
+  }
+}
+
+@keyframes guitarRock {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes scarfFlutter {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+/* Floating Musical Notes */
+.music-notes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.music-notes .note {
+  position: absolute;
+  font-weight: 800;
+  font-size: 1rem;
+  opacity: 0;
+  animation: floatMusicNote 2.2s ease-out infinite;
+}
+
+.music-notes .note-1 {
+  left: 16px;
+  top: 26px;
+  color: #c81e3a;
+  animation-delay: 0s;
+}
+
+.music-notes .note-2 {
+  right: 12px;
+  top: 18px;
+  color: #15803d;
+  font-size: 1.15rem;
+  animation-delay: 0.55s;
+}
+
+.music-notes .note-3 {
+  left: 44px;
+  top: 6px;
+  color: #d97706;
+  font-size: 0.95rem;
+  animation-delay: 1.1s;
+}
+
+.music-notes .note-4 {
+  right: 30px;
+  top: 32px;
+  color: #0284c7;
+  font-size: 1.05rem;
+  animation-delay: 1.65s;
+}
+
+@keyframes floatMusicNote {
+  0% {
+    opacity: 0;
+    transform: translate(0, 12px) scale(0.7) rotate(-10deg);
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(10px, -34px) scale(1.15) rotate(16deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .jamming-snowman {
+    right: 10px;
+    bottom: 68px;
+  }
+
+  .snowman-svg {
+    width: 88px;
+    height: 98px;
+  }
+
+  .snowman-bubble {
+    font-size: 0.68rem;
+    padding: 0.28rem 0.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake,
+  .christmas-lights .bulb,
+  .snowman-body,
+  .snowman-head,
+  .snowman-arm-right,
+  .snowman-guitar,
+  .snowman-scarf-tail,
+  .music-notes .note {
+    animation: none !important;
+  }
 }
