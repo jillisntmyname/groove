@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-03T12:11:51.321Z",
+  "lastUpdated": "2026-12-04T18:34:42.077Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -3961,6 +3961,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/vienna-light-orchestra-duke-energy-center-for-the-arts-mahaffey-theater-20261211"
     },
     {
+      "id": "localbreweries-2026-12-11-lorraine-tampa-skatepark",
+      "title": "Lorraine - Tampa - Skatepark Of Tampa (SPoT) - Dec 11, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-11",
+      "time": "1:00 PM",
+      "stage": "Skatepark Of Tampa (SPoT)",
+      "description": "Lorraine at Skatepark Of Tampa (SPoT) on Dec 11, 2026",
+      "url": "https://www.jambase.com/show/lorraine-skatepark-of-tampa-spot-20261211"
+    },
+    {
       "id": "orpheum-2026-12-12",
       "title": "The Lemon Twigs w/ The Liquid Sunshine",
       "venueId": "orpheum",
@@ -4129,6 +4139,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "&lt;p&gt;https://www.ticketweb.com/event/twisted-sister-featuring-sebastian-bach-fergs-pavilion-tickets/14213054&lt;/p&gt;\\n",
       "url": "https://fergssportsbar.com/event/twisted-sister-concert/"
+    },
+    {
+      "id": "localbreweries-2026-12-12-usher-tampa-raymond-jame",
+      "title": "Usher - Tampa - Raymond James Stadium - Dec 12, 2026",
+      "venueId": "localbreweries",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "stage": "Raymond James Stadium",
+      "description": "Usher at Raymond James Stadium on Dec 12, 2026",
+      "url": "https://www.jambase.com/show/usher-raymond-james-stadium-20261212"
+    },
+    {
+      "id": "localbreweries-2026-12-12-grupo-niche-st-petersbur",
+      "title": "Grupo Niche - St. Petersburg - Ferg's Sports Bar &#038; Grill - Dec 12, 2026",
+      "venueId": "fergs",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "stage": "Ferg's Sports Bar &#038; Grill",
+      "description": "Grupo Niche at Ferg's Sports Bar &#038; Grill on Dec 12, 2026",
+      "url": "https://www.jambase.com/show/grupo-niche-fergs-sports-bar-grill-20261212"
+    },
+    {
+      "id": "localbreweries-2026-12-12-kenny-g-clearwater-ruth-",
+      "title": "Kenny G - Clearwater - Ruth Eckerd Hall - Dec 12, 2026",
+      "venueId": "rutheckerd",
+      "date": "2026-12-12",
+      "time": "2:30 PM",
+      "stage": "Ruth Eckerd Hall",
+      "description": "Kenny G at Ruth Eckerd Hall on Dec 12, 2026",
+      "url": "https://www.jambase.com/show/kenny-g-ruth-eckerd-hall-20261212"
     },
     {
       "id": "newworld-2026-12-13",
@@ -5059,6 +5099,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-montreal-canadiens/"
+    },
+    {
+      "id": "orpheum-2026-12-31-554142",
+      "title": "Emo Night New Years Eve",
+      "venueId": "orpheum",
+      "date": "2026-12-31",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/emo-night-new-years-eve-tickets-2005946554142?aff=odwdwdspacecraft"
     },
     {
       "id": "newworld-2027-01-01",
