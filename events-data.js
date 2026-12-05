@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-04T21:20:09.564Z",
+  "lastUpdated": "2026-12-05T18:32:39.659Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -4321,6 +4321,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/kenny-g-ruth-eckerd-hall-20261212"
     },
     {
+      "id": "localbreweries-2026-12-12-skream-tampa-cinco-socce",
+      "title": "Skream",
+      "venueId": "localbreweries",
+      "date": "2026-12-12",
+      "time": "10:00 PM",
+      "stage": "Cinco Soccer",
+      "description": "Skream at Cinco Soccer on Dec 12, 2026",
+      "url": "https://www.jambase.com/show/skream-cinco-soccer-20261212"
+    },
+    {
+      "id": "localbreweries-2026-12-12-rotary-venice-wellen-par",
+      "title": "Rotary",
+      "venueId": "localbreweries",
+      "date": "2026-12-12",
+      "time": "6:00 PM",
+      "stage": "Wellen Park – Heritage Tree",
+      "description": "Rotary at Wellen Park – Heritage Tree on Dec 12, 2026",
+      "url": "https://www.jambase.com/show/rotary-wellen-park-heritage-tree-20261212"
+    },
+    {
       "id": "newworld-2026-12-13",
       "title": "Moonstone",
       "venueId": "newworld",
@@ -5629,6 +5649,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Music Hall (18+ • TicketWeb)",
       "description": "Danish industrial/EBM legend Leæther Strip with Damascus Knives and Layne Lyre.",
       "url": "https://www.ticketweb.com/event/leather-strip-damascus-knives-layne-new-world-music-hall-tickets/14402844"
+    },
+    {
+      "id": "benchmark-2027-01-14-tampa-bay-lightning-vs-v",
+      "title": "Tampa Bay Lightning vs. Vegas Golden Knights",
+      "venueId": "benchmark",
+      "date": "2027-01-14",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-vegas-golden-knights/"
     },
     {
       "id": "ritzybor-2027-01-15",
