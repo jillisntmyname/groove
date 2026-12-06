@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-05T18:32:39.659Z",
+  "lastUpdated": "2026-12-06T18:25:27.696Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -4959,6 +4959,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/pitch-a-friend-5/"
+    },
+    {
+      "id": "yuengling-2026-12-19-south-florida-men-8217-s",
+      "title": "South Florida Men's Basketball vs. Kennesaw State",
+      "venueId": "yuengling",
+      "date": "2026-12-19",
+      "time": "2:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-kennesaw-state/"
     },
     {
       "id": "benchmark-2026-12-20",
