@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-06T18:25:27.696Z",
+  "lastUpdated": "2026-12-07T23:28:42.239Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5531,6 +5531,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-buffalo-sabres-2/"
     },
     {
+      "id": "yuengling-2027-01-02-south-florida-women-8217",
+      "title": "South Florida Women's Basketball vs. UTSA",
+      "venueId": "yuengling",
+      "date": "2027-01-02",
+      "time": "2:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-utsa/"
+    },
+    {
       "id": "fergs-2027-01-03-miller-lite-challenge",
       "title": "Miller Lite Challenge",
       "venueId": "fergs",
@@ -5619,6 +5629,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite)",
       "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
       "url": "https://www.eventbrite.com/e/cozy-has-been-re-scheduled-tickets-1992573398674?aff=odwdwdspacecraft"
+    },
+    {
+      "id": "skippers-2027-01-09-the-black-honkeys-deep",
+      "title": "The Black Honkeys + DEEP",
+      "venueId": "skippers",
+      "date": "2027-01-09",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $10.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/81842-the-black-honkeys-and-deep-tampa"
     },
     {
       "id": "orpheum-2027-01-10",
@@ -5801,6 +5821,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.rutheckerdhall.com/the-baycare-sound"
     },
     {
+      "id": "skippers-2027-01-23-albert-castiglia",
+      "title": "Albert Castiglia",
+      "venueId": "skippers",
+      "date": "2027-01-23",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $15.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/35583-albert-castiglia-tampa"
+    },
+    {
       "id": "skippers-2027-01-24-james-mcmurtry-betty-soo",
       "title": "James McMurtry + Betty Soo",
       "venueId": "skippers",
@@ -5849,6 +5879,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Skipperdome",
       "description": "Doors 7:00pm, Start 8:00pm. Tickets from $20.00 via Prekindle.",
       "url": "https://www.prekindle.com/event/12815-silverada-tampa"
+    },
+    {
+      "id": "skippers-2027-01-30-red-wanting-blue",
+      "title": "Red Wanting Blue",
+      "venueId": "skippers",
+      "date": "2027-01-30",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $22.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/47338-red-wanting-blue-tampa"
     },
     {
       "id": "jannus-2027-01-31",
@@ -6119,6 +6159,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite / AXS)",
       "description": "Stacked heavy bill featuring Boundaries with Spite, The Callous Daoboys, and Your Spirit Dies.",
       "url": "https://www.eventbrite.com/o/the-orpheum-177101558255"
+    },
+    {
+      "id": "skippers-2027-02-27-reverend-peyton-s-big-da",
+      "title": "Reverend Peyton's Big Damn Band",
+      "venueId": "skippers",
+      "date": "2027-02-27",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $20.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/75127-reverend-peytons-big-damn-band-tampa"
     },
     {
       "id": "baycare-2027-02-28",
