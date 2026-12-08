@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-07T23:28:42.239Z",
+  "lastUpdated": "2026-12-08T21:40:11.857Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -4421,6 +4421,56 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/miller-lite-challenge/2026-12-13/"
     },
     {
+      "id": "localbreweries-2026-12-13-jodeci-st-petersburg-duk",
+      "title": "Jodeci",
+      "venueId": "mahaffey",
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "stage": "Duke Energy Center for the Arts – Mahaffey Theater",
+      "description": "Jodeci at Duke Energy Center for the Arts – Mahaffey Theater on Dec 13, 2026",
+      "url": "https://www.jambase.com/show/jodeci-duke-energy-center-for-the-arts-mahaffey-theater-20261213"
+    },
+    {
+      "id": "localbreweries-2026-12-13-gaither-vocal-band-brand",
+      "title": "Gaither Vocal Band",
+      "venueId": "localbreweries",
+      "date": "2026-12-13",
+      "time": "6:00 PM",
+      "stage": "Bell Shoals Baptist Church",
+      "description": "Gaither Vocal Band at Bell Shoals Baptist Church on Dec 13, 2026",
+      "url": "https://www.jambase.com/show/gaither-vocal-band-bell-shoals-baptist-church-20261213"
+    },
+    {
+      "id": "localbreweries-2026-12-13-allman-betts-family-revi",
+      "title": "Allman Betts Family Revival",
+      "venueId": "localbreweries",
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "stage": "Van Wezel Performing Arts Hall",
+      "description": "The Allman Betts Band at Van Wezel Performing Arts Hall on Dec 13, 2026",
+      "url": "https://www.jambase.com/show/the-allman-betts-band-van-wezel-performing-arts-hall-20261213"
+    },
+    {
+      "id": "localbreweries-2026-12-13-wax-and-dj-hoppa-tampa-z",
+      "title": "Wax and DJ Hoppa",
+      "venueId": "localbreweries",
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "stage": "Zodiac Nightclub Tampa Bay",
+      "description": "Wax at Zodiac Nightclub Tampa Bay on Dec 13, 2026",
+      "url": "https://www.jambase.com/show/wax-zodiac-nightclub-tampa-bay-20261213"
+    },
+    {
+      "id": "localbreweries-2026-12-13-classic-albums-live-clea",
+      "title": "Classic Albums Live",
+      "venueId": "capitoltheatre",
+      "date": "2026-12-13",
+      "time": "8:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Classic Albums Live at Bilheimer Capitol Theatre on Dec 13, 2026",
+      "url": "https://www.jambase.com/show/classic-albums-live-bilheimer-capitol-theatre-20261213"
+    },
+    {
       "id": "sunshinecity-2026-12-14-mon",
       "title": "Bob & Jake's Monday Comedy Show",
       "venueId": "sunshinecity",
@@ -4449,6 +4499,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/trivia/2026-12-14/"
+    },
+    {
+      "id": "localbreweries-2026-12-14-leslie-odom-jr-sarasota-",
+      "title": "Leslie Odom Jr.",
+      "venueId": "localbreweries",
+      "date": "2026-12-14",
+      "time": "7:00 PM",
+      "stage": "Van Wezel Performing Arts Hall",
+      "description": "Leslie Odom Jr. at Van Wezel Performing Arts Hall on Dec 14, 2026",
+      "url": "https://www.jambase.com/show/leslie-odom-jr-van-wezel-performing-arts-hall-20261214"
     },
     {
       "id": "newworld-2026-12-15",
@@ -4561,6 +4621,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/open-jam-mic-night/2026-12-16/"
     },
     {
+      "id": "localbreweries-2026-12-16-allman-betts-family-revi",
+      "title": "Allman Betts Family Revival",
+      "venueId": "rutheckerd",
+      "date": "2026-12-16",
+      "time": "8:00 PM",
+      "stage": "Ruth Eckerd Hall",
+      "description": "The Allman Betts Band at Ruth Eckerd Hall on Dec 16, 2026",
+      "url": "https://www.jambase.com/show/the-allman-betts-band-ruth-eckerd-hall-20261216"
+    },
+    {
       "id": "sidesplitters-2026-12-17-brittany",
       "title": "Brittany Brave",
       "venueId": "sidesplitters",
@@ -4649,6 +4719,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-calgary-flames/"
+    },
+    {
+      "id": "localbreweries-2026-12-17-polovich-tampa-511-frank",
+      "title": "POLOVICH",
+      "venueId": "localbreweries",
+      "date": "2026-12-17",
+      "time": "9:00 PM",
+      "stage": "511 Franklin",
+      "description": "POLOVICH at 511 Franklin on Dec 17, 2026",
+      "url": "https://www.jambase.com/show/polovich-511-franklin-20261217"
     },
     {
       "id": "orpheum-2026-12-18",
@@ -4809,6 +4889,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "Live performance at Ferg's Sports Bar & Grill.",
       "url": "https://fergssportsbar.com/event/pitch-a-friend-5/"
+    },
+    {
+      "id": "localbreweries-2026-12-18-valerie-june-sarasota-ri",
+      "title": "Valerie June",
+      "venueId": "localbreweries",
+      "date": "2026-12-18",
+      "time": "7:30 PM",
+      "stage": "Ringling Museum of Art",
+      "description": "Valerie June at Ringling Museum of Art on Dec 18, 2026",
+      "url": "https://www.jambase.com/show/valerie-june-ringling-museum-of-art-20261218"
     },
     {
       "id": "skippers-2026-12-19",
@@ -5749,6 +5839,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Biergarten (Free)",
       "description": "Free Biergarten performance by S.G. Wood from 5–7 PM (listed in New World Upcoming Events view).",
       "url": "https://www.newworldtampa.com/events/s-g-wood-5f9a3741"
+    },
+    {
+      "id": "benchmark-2027-01-16-tampa-bay-lightning-vs-o",
+      "title": "Tampa Bay Lightning vs. Ottawa Senators",
+      "venueId": "benchmark",
+      "date": "2027-01-16",
+      "time": "3:30 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-ottawa-senators-2/"
+    },
+    {
+      "id": "skippers-2027-01-16-appalachian-road-show-mi",
+      "title": "Appalachian Road Show + Mitch Lind and the Lagerheads",
+      "venueId": "skippers",
+      "date": "2027-01-16",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $25.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/74872-appalachian-road-show-tampa"
     },
     {
       "id": "straz-2027-01-19",
