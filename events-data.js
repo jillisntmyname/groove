@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-08T21:40:11.857Z",
+  "lastUpdated": "2026-12-10T00:29:21.140Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5729,6 +5729,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Skipperdome",
       "description": "Doors 7:00pm, Start 8:00pm. Tickets from $10.00 via Prekindle.",
       "url": "https://www.prekindle.com/event/81842-the-black-honkeys-and-deep-tampa"
+    },
+    {
+      "id": "orpheum-2027-01-09-116104",
+      "title": "Gimme Gimme Disco",
+      "venueId": "orpheum",
+      "date": "2027-01-09",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/gimme-gimme-disco-tickets-2004244116104?aff=odwdwdspacecraft"
     },
     {
       "id": "orpheum-2027-01-10",
