@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-10T00:29:21.140Z",
+  "lastUpdated": "2026-12-11T02:58:37.303Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -4631,6 +4631,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/the-allman-betts-band-ruth-eckerd-hall-20261216"
     },
     {
+      "id": "localbreweries-2026-12-16-murray-hidary-tampa-wate",
+      "title": "Murray Hidary",
+      "venueId": "localbreweries",
+      "date": "2026-12-16",
+      "time": "5:30 PM",
+      "stage": "Waterworks Park Amphitheater",
+      "description": "Murray Hidary at Waterworks Park Amphitheater on Dec 16, 2026",
+      "url": "https://www.jambase.com/show/murray-hidary-waterworks-park-amphitheater-20261216"
+    },
+    {
       "id": "sidesplitters-2026-12-17-brittany",
       "title": "Brittany Brave",
       "venueId": "sidesplitters",
@@ -5649,6 +5659,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-buffalo-sabres-2/"
+    },
+    {
+      "id": "yuengling-2027-01-03-south-florida-men-8217-s",
+      "title": "South Florida Men's Basketball vs. Memphis",
+      "venueId": "yuengling",
+      "date": "2027-01-03",
+      "time": "1:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-memphis/"
     },
     {
       "id": "jannus-2027-01-06",
