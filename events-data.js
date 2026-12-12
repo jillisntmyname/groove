@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-11T02:58:37.303Z",
+  "lastUpdated": "2026-12-12T02:58:46.364Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6379,6 +6379,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite / StubHub)",
       "description": "Alternative artist Jared Benjamin brings the Icarus 2 Close To The Sun Tour to Tampa.",
       "url": "https://www.eventbrite.com/o/the-orpheum-177101558255"
+    },
+    {
+      "id": "skippers-2027-04-03-smokey-jones-and-the-thr",
+      "title": "Smokey Jones and the Three Dollar Pistols",
+      "venueId": "skippers",
+      "date": "2027-04-03",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $15.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/79589-smokey-jones-and-the-three-dollar-pistols-tampa"
     },
     {
       "id": "skippers-2027-04-04-north-mississippi-allsta",
