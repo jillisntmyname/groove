@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-12T02:58:46.364Z",
+  "lastUpdated": "2026-12-13T01:42:15.552Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5931,6 +5931,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.newworldtampa.com/events/that-1-guy"
     },
     {
+      "id": "orpheum-2027-01-20-709607",
+      "title": "Starkill",
+      "venueId": "orpheum",
+      "date": "2027-01-20",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/starkill-tickets-2005946709607?aff=odwdwdspacecraft"
+    },
+    {
       "id": "newworld-2027-01-21-all",
       "title": "Adjust The Sails x Thoughts On Bowling & We Hate Rowan (Music Hall) + Jon 'Blackdog' Ridnell (5 PM Free Biergarten)",
       "venueId": "newworld",
@@ -5949,6 +5959,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "The Ritz Main Room",
       "description": "HEYZ live at The Ritz Ybor with Sando, Spacewubz, and Telapavmusic.",
       "url": "https://theritzybor.com/"
+    },
+    {
+      "id": "benchmark-2027-01-22-pbr-unleash-the-beast",
+      "title": "PBR: Unleash the Beast",
+      "venueId": "benchmark",
+      "date": "2027-01-22",
+      "time": "7:45 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/pbr-unleash-the-beast-2/"
     },
     {
       "id": "baycare-2027-01-23",
