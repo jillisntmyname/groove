@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-13T01:42:15.552Z",
+  "lastUpdated": "2026-12-14T01:29:57.593Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5989,6 +5989,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Skipperdome",
       "description": "Doors 7:00pm, Start 8:00pm. Tickets from $15.00 via Prekindle.",
       "url": "https://www.prekindle.com/event/35583-albert-castiglia-tampa"
+    },
+    {
+      "id": "orpheum-2027-01-23-889426",
+      "title": "Broadway Rave",
+      "venueId": "orpheum",
+      "date": "2027-01-23",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/broadway-rave-tickets-2004243889426?aff=odwdwdspacecraft"
     },
     {
       "id": "skippers-2027-01-24-james-mcmurtry-betty-soo",
