@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-16T04:37:12.043Z",
+  "lastUpdated": "2026-12-16T19:44:47.650Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5789,6 +5789,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Jannus Courtyard",
       "description": "Oakland R&B, funk, and Southern soul party band The California Honeydrops.",
       "url": "https://www.jannuslive.com/"
+    },
+    {
+      "id": "yuengling-2027-01-06-south-florida-women-8217",
+      "title": "South Florida Women's Basketball vs. Tulsa",
+      "venueId": "yuengling",
+      "date": "2027-01-06",
+      "time": "7:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-tulsa/"
     },
     {
       "id": "newworld-2027-01-08",
