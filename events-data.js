@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-15T07:13:24.601Z",
+  "lastUpdated": "2026-12-16T04:37:12.043Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -4911,6 +4911,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/valerie-june-ringling-museum-of-art-20261218"
     },
     {
+      "id": "localbreweries-2026-12-18-murray-hidary-sarasota-s",
+      "title": "Murray Hidary",
+      "venueId": "localbreweries",
+      "date": "2026-12-18",
+      "time": "5:30 PM",
+      "stage": "Siesta Key Public Beach",
+      "description": "Murray Hidary at Siesta Key Public Beach on Dec 18, 2026",
+      "url": "https://www.jambase.com/show/murray-hidary-siesta-key-public-beach-20261218"
+    },
+    {
       "id": "skippers-2026-12-19",
       "title": "Eric Johanson",
       "venueId": "skippers",
@@ -5071,6 +5081,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-kennesaw-state/"
     },
     {
+      "id": "localbreweries-2026-12-19-divas3-pinellas-park-pin",
+      "title": "Divas3",
+      "venueId": "localbreweries",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "stage": "Pinellas Park Performing Arts Center",
+      "description": "Divas3 at Pinellas Park Performing Arts Center on Dec 19, 2026",
+      "url": "https://www.jambase.com/show/divas3-pinellas-park-performing-arts-center-20261219"
+    },
+    {
+      "id": "localbreweries-2026-12-19-heralds-of-harmony-tampa",
+      "title": "Heralds of Harmony",
+      "venueId": "localbreweries",
+      "date": "2026-12-19",
+      "time": "3:30 PM",
+      "stage": "USF Concert Hall",
+      "description": "Heralds of Harmony at USF Concert Hall on Dec 19, 2026",
+      "url": "https://www.jambase.com/show/heralds-of-harmony-usf-concert-hall-20261219"
+    },
+    {
       "id": "benchmark-2026-12-20",
       "title": "Trans-Siberian Orchestra – The Ghosts of Christmas Eve",
       "venueId": "benchmark",
@@ -5189,6 +5219,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-st-louis-blues/"
+    },
+    {
+      "id": "localbreweries-2026-12-22-jim-brickman-sarasota-va",
+      "title": "Jim Brickman",
+      "venueId": "localbreweries",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "stage": "Van Wezel Performing Arts Hall",
+      "description": "Jim Brickman at Van Wezel Performing Arts Hall on Dec 22, 2026",
+      "url": "https://www.jambase.com/show/jim-brickman-van-wezel-performing-arts-hall-20261222"
     },
     {
       "id": "benchmark-2026-12-23-tampa-bay-lightning-vs-s",
@@ -5391,6 +5431,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/trivia/2026-12-28/"
     },
     {
+      "id": "localbreweries-2026-12-28-straight-no-chaser-saras",
+      "title": "Straight No Chaser",
+      "venueId": "localbreweries",
+      "date": "2026-12-28",
+      "time": "7:00 PM",
+      "stage": "Van Wezel Performing Arts Hall",
+      "description": "Straight No Chaser at Van Wezel Performing Arts Hall on Dec 28, 2026",
+      "url": "https://www.jambase.com/show/straight-no-chaser-van-wezel-performing-arts-hall-20261228"
+    },
+    {
       "id": "fergs-2026-12-29",
       "title": "Sevendust",
       "venueId": "fergs",
@@ -5561,6 +5611,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/new-years-eve-party-in-the-clubhouse/"
     },
     {
+      "id": "localbreweries-2026-12-31-dj-pitsi-tarpon-springs-",
+      "title": "Dj Pitsi",
+      "venueId": "localbreweries",
+      "date": "2026-12-31",
+      "time": "9:30 PM",
+      "stage": "Saint Nicholas Community Center &#038; Conference Hall",
+      "description": "Dj Pitsi at Saint Nicholas Community Center &#038; Conference Hall on Dec 31, 2026",
+      "url": "https://www.jambase.com/show/dj-pitsi-saint-nicholas-community-center-conference-hall-20261231"
+    },
+    {
+      "id": "localbreweries-2026-12-31-leanne-mcgroary-st-peter",
+      "title": "Leanne McGroary",
+      "venueId": "localbreweries",
+      "date": "2026-12-31",
+      "time": "8:00 PM",
+      "stage": "Welcome To The Farm",
+      "description": "Leanne McGroary at Welcome To The Farm on Dec 31, 2026",
+      "url": "https://www.jambase.com/show/leanne-mcgroary-welcome-to-the-farm-20261231"
+    },
+    {
       "id": "newworld-2027-01-01",
       "title": "Sawyer Hill",
       "venueId": "newworld",
@@ -5589,6 +5659,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ferg's Sports Bar & Grill",
       "description": "&lt;p&gt;VIP options available&lt;/p&gt;\\n",
       "url": "https://fergssportsbar.com/event/new-years-eve-party-in-the-clubhouse/"
+    },
+    {
+      "id": "localbreweries-2027-01-01-wooli-tampa-the-ritz-ybo",
+      "title": "Wooli",
+      "venueId": "ritzybor",
+      "date": "2027-01-01",
+      "time": "10:00 PM",
+      "stage": "The Ritz Ybor",
+      "description": "Wooli at The Ritz Ybor on Jan 1, 2027",
+      "url": "https://www.jambase.com/show/wooli-the-ritz-ybor-20270101"
+    },
+    {
+      "id": "localbreweries-2027-01-01-darby-tampa-aloft-by-mar",
+      "title": "Darby",
+      "venueId": "localbreweries",
+      "date": "2027-01-01",
+      "time": "2:00 PM",
+      "stage": "Aloft by Marriott Tampa Downtown",
+      "description": "Darby at Aloft by Marriott Tampa Downtown on Jan 1, 2027",
+      "url": "https://www.jambase.com/show/darby-aloft-by-marriott-tampa-downtown-20270101"
     },
     {
       "id": "orpheum-2027-01-02",
@@ -5641,6 +5731,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-utsa/"
     },
     {
+      "id": "localbreweries-2027-01-02-a-j-ghent-st-petersburg-",
+      "title": "A.J. Ghent",
+      "venueId": "mahaffey",
+      "date": "2027-01-02",
+      "time": "7:30 PM",
+      "stage": "Duke Energy Center for the Arts – Mahaffey Theater",
+      "description": "A.J. Ghent at Duke Energy Center for the Arts – Mahaffey Theater on Jan 2, 2027",
+      "url": "https://www.jambase.com/show/a-j-ghent-duke-energy-center-for-the-arts-mahaffey-theater-20270102"
+    },
+    {
       "id": "fergs-2027-01-03-miller-lite-challenge",
       "title": "Miller Lite Challenge",
       "venueId": "fergs",
@@ -5671,6 +5771,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-memphis/"
     },
     {
+      "id": "localbreweries-2027-01-03-donna-the-buffalo-clearw",
+      "title": "Donna the Buffalo",
+      "venueId": "capitoltheatre",
+      "date": "2027-01-03",
+      "time": "7:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Donna the Buffalo at Bilheimer Capitol Theatre on Jan 3, 2027",
+      "url": "https://www.jambase.com/show/donna-the-buffalo-bilheimer-capitol-theatre-20270103"
+    },
+    {
       "id": "jannus-2027-01-06",
       "title": "The California Honeydrops – Winter 2027 Tour",
       "venueId": "jannus",
@@ -5699,6 +5809,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite)",
       "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
       "url": "https://www.eventbrite.com/e/oddities-bingo-tickets-2005242916543?aff=odwdwdspacecraft"
+    },
+    {
+      "id": "localbreweries-2027-01-08-bachman-turner-overdrive",
+      "title": "Bachman-Turner Overdrive",
+      "venueId": "rutheckerd",
+      "date": "2027-01-08",
+      "time": "7:00 PM",
+      "stage": "Ruth Eckerd Hall",
+      "description": "Bachman-Turner Overdrive at Ruth Eckerd Hall on Jan 8, 2027",
+      "url": "https://www.jambase.com/show/bachman-turner-overdrive-ruth-eckerd-hall-20270108"
+    },
+    {
+      "id": "localbreweries-2027-01-08-david-brighton-s-space-o",
+      "title": "David Brighton's Space Oddity",
+      "venueId": "capitoltheatre",
+      "date": "2027-01-08",
+      "time": "8:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "David Brighton's Space Oddity at Bilheimer Capitol Theatre on Jan 8, 2027",
+      "url": "https://www.jambase.com/show/david-brightons-space-oddity-bilheimer-capitol-theatre-20270108"
+    },
+    {
+      "id": "localbreweries-2027-01-08-departure-a-tribute-to-j",
+      "title": "Departure - A Tribute To Journey",
+      "venueId": "localbreweries",
+      "date": "2027-01-08",
+      "time": "7:00 PM",
+      "stage": "Riverview Performing Arts Center",
+      "description": "Departure – A Tribute To Journey at Riverview Performing Arts Center on Jan 8, 2027",
+      "url": "https://www.jambase.com/show/departure-a-tribute-to-journey-riverview-performing-arts-center-20270108"
     },
     {
       "id": "orpheum-2027-01-09",
@@ -5761,6 +5901,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.eventbrite.com/e/gimme-gimme-disco-tickets-2004244116104?aff=odwdwdspacecraft"
     },
     {
+      "id": "localbreweries-2027-01-09-seth-david-tampa-tampa-k",
+      "title": "Seth David",
+      "venueId": "localbreweries",
+      "date": "2027-01-09",
+      "time": "10:00 PM",
+      "stage": "Tampa Karaoke",
+      "description": "Seth David at Tampa Karaoke on Jan 9, 2027",
+      "url": "https://www.jambase.com/show/seth-david-tampa-karaoke-20270109"
+    },
+    {
+      "id": "localbreweries-2027-01-09-guavatron-dunedin-dunedi",
+      "title": "Guavatron",
+      "venueId": "localbreweries",
+      "date": "2027-01-09",
+      "time": "7:30 PM",
+      "stage": "Dunedin Brewery",
+      "description": "Guavatron at Dunedin Brewery on Jan 9, 2027",
+      "url": "https://www.jambase.com/show/guavatron-dunedin-brewery-20270109"
+    },
+    {
       "id": "orpheum-2027-01-10",
       "title": "Filth ('We Did It All for the Glizzy' Tour) w/ Resistor",
       "venueId": "orpheum",
@@ -5779,6 +5939,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Biergarten",
       "description": "Country, Americana, and Appalachian traditional songwriter Alma Russ (Free in the Biergarten).",
       "url": "https://www.newworldtampa.com/events"
+    },
+    {
+      "id": "localbreweries-2027-01-10-rhett-miller-safety-harb",
+      "title": "Rhett Miller",
+      "venueId": "localbreweries",
+      "date": "2027-01-10",
+      "time": "5:30 PM",
+      "stage": "Safety Harbor Art And Music Center",
+      "description": "Rhett Miller at Safety Harbor Art And Music Center on Jan 10, 2027",
+      "url": "https://www.jambase.com/show/rhett-miller-safety-harbor-art-and-music-center-20270110"
     },
     {
       "id": "rutheckerd-2027-01-11",
@@ -5841,6 +6011,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.prekindle.com/event/48217-carbon-leaf-tampa"
     },
     {
+      "id": "orpheum-2027-01-15-707039",
+      "title": "Ravefurrest",
+      "venueId": "orpheum",
+      "date": "2027-01-15",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/ravefurrest-tickets-2006900707039?aff=odwdwdspacecraft"
+    },
+    {
       "id": "orpheum-2027-01-16",
       "title": "Emo Night Brooklyn",
       "venueId": "orpheum",
@@ -5889,6 +6069,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Skipperdome",
       "description": "Doors 7:00pm, Start 8:00pm. Tickets from $25.00 via Prekindle.",
       "url": "https://www.prekindle.com/event/74872-appalachian-road-show-tampa"
+    },
+    {
+      "id": "orpheum-2027-01-16-148926",
+      "title": "Glee Night",
+      "venueId": "orpheum",
+      "date": "2027-01-16",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/glee-night-tickets-2006838148926?aff=odwdwdspacecraft"
     },
     {
       "id": "straz-2027-01-19",
