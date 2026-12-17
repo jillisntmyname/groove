@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-16T19:44:47.650Z",
+  "lastUpdated": "2026-12-17T16:11:09.865Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5801,6 +5801,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-tulsa/"
     },
     {
+      "id": "yuengling-2027-01-07-south-florida-men-8217-s",
+      "title": "South Florida Men's Basketball vs. Charlotte",
+      "venueId": "yuengling",
+      "date": "2027-01-07",
+      "time": "7:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-charlotte/"
+    },
+    {
       "id": "newworld-2027-01-08",
       "title": "Keep Flying & The Jukebox Romantics w/ Discord Theory, Pet Lizard & Nonsense",
       "venueId": "newworld",
@@ -6579,6 +6589,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite / SeatGeek)",
       "description": "Futurepop / synth-industrial legends VNV Nation perform an extended evening concert at The Orpheum.",
       "url": "https://www.eventbrite.com/o/the-orpheum-177101558255"
+    },
+    {
+      "id": "skippers-2027-03-13-sunny-sweeney",
+      "title": "Sunny Sweeney",
+      "venueId": "skippers",
+      "date": "2027-03-13",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $25.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/22866-sunny-sweeney-tampa"
     },
     {
       "id": "orpheum-2027-03-14",
