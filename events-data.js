@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-17T16:11:09.865Z",
+  "lastUpdated": "2026-12-18T16:00:19.088Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6221,6 +6221,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.prekindle.com/event/31541-james-mcmurtry-and-betty-soo-tampa"
     },
     {
+      "id": "benchmark-2027-01-26-tampa-bay-lightning-vs-l",
+      "title": "Tampa Bay Lightning vs. Los Angeles Kings",
+      "venueId": "benchmark",
+      "date": "2027-01-26",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-los-angeles-kings/"
+    },
+    {
       "id": "skippers-2027-01-28-danielle-nicole",
       "title": "Danielle Nicole",
       "venueId": "skippers",
@@ -6619,6 +6629,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite / JamBase)",
       "description": "Soul/R&B artists Gabriel Jacoby and Tiger Lewis on the Gutta Child Tour.",
       "url": "https://www.eventbrite.com/o/the-orpheum-177101558255"
+    },
+    {
+      "id": "skippers-2027-03-20-fred-eaglesmith",
+      "title": "Fred Eaglesmith",
+      "venueId": "skippers",
+      "date": "2027-03-20",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $50.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/73531-fred-eaglesmith-tampa"
     },
     {
       "id": "orpheum-2027-03-24",
