@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-18T16:00:19.088Z",
+  "lastUpdated": "2026-12-19T15:16:20.898Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6099,6 +6099,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite)",
       "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
       "url": "https://www.eventbrite.com/e/glee-night-tickets-2006838148926?aff=odwdwdspacecraft"
+    },
+    {
+      "id": "yuengling-2027-01-16-winter-jam-2027",
+      "title": "Winter Jam 2027",
+      "venueId": "yuengling",
+      "date": "2027-01-16",
+      "time": "6:00 PM",
+      "stage": "Yuengling Center",
+      "description": "&lt;p&gt;$15 donation at the door, no ticket required! JamTour.com&lt;/p&gt;\\n",
+      "url": "https://www.yuenglingcenter.com/event/winter-jam-2027/"
     },
     {
       "id": "straz-2027-01-19",
