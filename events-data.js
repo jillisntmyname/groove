@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-20T15:29:50.896Z",
+  "lastUpdated": "2026-12-21T19:38:18.240Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6219,6 +6219,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Main Room (Eventbrite)",
       "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
       "url": "https://www.eventbrite.com/e/broadway-rave-tickets-2004243889426?aff=odwdwdspacecraft"
+    },
+    {
+      "id": "orpheum-2027-01-23-526936",
+      "title": "The Trl Party",
+      "venueId": "orpheum",
+      "date": "2027-01-23",
+      "time": "7:00 PM",
+      "stage": "Main Room (Eventbrite)",
+      "description": "Live at The Orpheum Tampa (Source: https://www.theorpheum.com/).",
+      "url": "https://www.eventbrite.com/e/the-trl-party-tickets-2005737526936?aff=odwdwdspacecraft"
     },
     {
       "id": "skippers-2027-01-24-james-mcmurtry-betty-soo",
