@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-21T19:38:18.240Z",
+  "lastUpdated": "2026-12-22T17:20:16.985Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5291,6 +5291,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://fergssportsbar.com/event/trivia-night/2026-12-24/"
     },
     {
+      "id": "localbreweries-2026-12-25-joezi-tampa-zodiac-night",
+      "title": "Joezi",
+      "venueId": "localbreweries",
+      "date": "2026-12-25",
+      "time": "9:00 PM",
+      "stage": "Zodiac Nightclub Tampa Bay",
+      "description": "Joezi at Zodiac Nightclub Tampa Bay on Dec 25, 2026",
+      "url": "https://www.jambase.com/show/joezi-zodiac-nightclub-tampa-bay-20261225"
+    },
+    {
       "id": "ritzybor-2026-12-26",
       "title": "Svdden Death – 2026 Tour",
       "venueId": "ritzybor",
@@ -5349,6 +5359,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/gaffigan-2026/"
+    },
+    {
+      "id": "localbreweries-2026-12-26-bautista-tampa-zodiac-ni",
+      "title": "Bautista",
+      "venueId": "localbreweries",
+      "date": "2026-12-26",
+      "time": "9:00 PM",
+      "stage": "Zodiac Nightclub Tampa Bay",
+      "description": "Bautista at Zodiac Nightclub Tampa Bay on Dec 26, 2026",
+      "url": "https://www.jambase.com/show/bautista-zodiac-nightclub-tampa-bay-20261226"
     },
     {
       "id": "hardrock-2026-12-27",
@@ -5479,6 +5499,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-nashville-predators-2/"
+    },
+    {
+      "id": "localbreweries-2026-12-29-sevendust-st-petersburg-",
+      "title": "Sevendust",
+      "venueId": "localbreweries",
+      "date": "2026-12-29",
+      "time": "7:00 PM",
+      "stage": "Ferg’s Sports Bar & Grill",
+      "description": "Sevendust at Ferg’s Sports Bar & Grill on Dec 29, 2026",
+      "url": "https://www.jambase.com/show/sevendust-fergs-sports-bar-grill-20261229"
     },
     {
       "id": "benchmark-2026-12-30-tampa-bay-lightning-vs-n",
@@ -5741,6 +5771,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/a-j-ghent-duke-energy-center-for-the-arts-mahaffey-theater-20270102"
     },
     {
+      "id": "localbreweries-2027-01-02-gryffin-tampa-cuban-club",
+      "title": "Gryffin",
+      "venueId": "localbreweries",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "stage": "Cuban Club",
+      "description": "Gryffin at Cuban Club on Jan 2, 2027",
+      "url": "https://www.jambase.com/show/gryffin-cuban-club-20270102"
+    },
+    {
       "id": "fergs-2027-01-03-miller-lite-challenge",
       "title": "Miller Lite Challenge",
       "venueId": "fergs",
@@ -5809,6 +5849,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Yuengling Center",
       "description": "Live performance at Yuengling Center.",
       "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-charlotte/"
+    },
+    {
+      "id": "localbreweries-2027-01-07-twanguero-sarasota-first",
+      "title": "Twanguero",
+      "venueId": "localbreweries",
+      "date": "2027-01-07",
+      "time": "7:00 PM",
+      "stage": "First Congregational UCC",
+      "description": "Twanguero at First Congregational UCC on Jan 7, 2027",
+      "url": "https://www.jambase.com/show/twanguero-first-congregational-ucc-20270107"
     },
     {
       "id": "newworld-2027-01-08",
@@ -5981,6 +6031,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.rutheckerdhall.com/events"
     },
     {
+      "id": "localbreweries-2027-01-12-david-foster-the-hitman-",
+      "title": "David Foster: The Hitman Cruise",
+      "venueId": "localbreweries",
+      "date": "2027-01-12",
+      "time": "7:30 PM",
+      "stage": "Port of Tampa",
+      "description": "David Foster: The Hitman Cruise on Jan 12 - 17, 2027 in Tampa, FL",
+      "url": "https://www.jambase.com/festival/david-foster-the-hitman-cruise-2027"
+    },
+    {
+      "id": "localbreweries-2027-01-12-liverpool-legends-saraso",
+      "title": "Liverpool Legends",
+      "venueId": "localbreweries",
+      "date": "2027-01-12",
+      "time": "7:00 PM",
+      "stage": "Van Wezel Performing Arts Hall",
+      "description": "Liverpool Legends at Van Wezel Performing Arts Hall on Jan 12, 2027",
+      "url": "https://www.jambase.com/show/liverpool-legends-van-wezel-performing-arts-hall-20270112"
+    },
+    {
       "id": "newworld-2027-01-13-leather",
       "title": "Leæther Strip, Damascus Knives, & Layne Lyre",
       "venueId": "newworld",
@@ -5989,6 +6059,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Music Hall (18+ • TicketWeb)",
       "description": "Danish industrial/EBM legend Leæther Strip with Damascus Knives and Layne Lyre.",
       "url": "https://www.ticketweb.com/event/leather-strip-damascus-knives-layne-new-world-music-hall-tickets/14402844"
+    },
+    {
+      "id": "localbreweries-2027-01-13-leo-kottke-clearwater-bi",
+      "title": "Leo Kottke",
+      "venueId": "capitoltheatre",
+      "date": "2027-01-13",
+      "time": "8:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Leo Kottke at Bilheimer Capitol Theatre on Jan 13, 2027",
+      "url": "https://www.jambase.com/show/leo-kottke-bilheimer-capitol-theatre-20270113"
+    },
+    {
+      "id": "localbreweries-2027-01-13-bee-gees-now-bee-gees-tr",
+      "title": "Bee Gees Now - Bee Gees Tribute",
+      "venueId": "localbreweries",
+      "date": "2027-01-13",
+      "time": "7:00 PM",
+      "stage": "Venice Community Center",
+      "description": "Florida Bee Gees – Bee Gees Tribute at Venice Community Center on Jan 13, 2027",
+      "url": "https://www.jambase.com/show/florida-bee-gees-bee-gees-tribute-venice-community-center-20270113"
     },
     {
       "id": "benchmark-2027-01-14-tampa-bay-lightning-vs-v",
@@ -6109,6 +6199,56 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Yuengling Center",
       "description": "&lt;p&gt;$15 donation at the door, no ticket required! JamTour.com&lt;/p&gt;\\n",
       "url": "https://www.yuenglingcenter.com/event/winter-jam-2027/"
+    },
+    {
+      "id": "localbreweries-2027-01-16-judy-collins-clearwater-",
+      "title": "Judy Collins",
+      "venueId": "capitoltheatre",
+      "date": "2027-01-16",
+      "time": "8:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Judy Collins at Bilheimer Capitol Theatre on Jan 16, 2027",
+      "url": "https://www.jambase.com/show/judy-collins-bilheimer-capitol-theatre-20270116"
+    },
+    {
+      "id": "localbreweries-2027-01-16-the-string-cheese-incide",
+      "title": "The String Cheese Incident",
+      "venueId": "jannus",
+      "date": "2027-01-16",
+      "time": "7:15 PM",
+      "stage": "Jannus Live",
+      "description": "The String Cheese Incident at Jannus Live on Jan 16, 2027",
+      "url": "https://www.jambase.com/show/the-string-cheese-incident-jannus-live-20270116"
+    },
+    {
+      "id": "localbreweries-2027-01-16-murray-hidary-sarasota-s",
+      "title": "Murray Hidary",
+      "venueId": "localbreweries",
+      "date": "2027-01-16",
+      "time": "5:30 PM",
+      "stage": "Siesta Key Public Beach",
+      "description": "Murray Hidary at Siesta Key Public Beach on Jan 16, 2027",
+      "url": "https://www.jambase.com/show/murray-hidary-siesta-key-public-beach-20270116"
+    },
+    {
+      "id": "yuengling-2027-01-17-south-florida-men-8217-s",
+      "title": "South Florida Men's Basketball vs. Tulsa",
+      "venueId": "yuengling",
+      "date": "2027-01-17",
+      "time": "1:00 PM",
+      "stage": "Yuengling Center",
+      "description": "Live performance at Yuengling Center.",
+      "url": "https://www.yuenglingcenter.com/event/south-florida-mens-basketball-vs-tulsa/"
+    },
+    {
+      "id": "localbreweries-2027-01-17-subtronics-tampa-seminol",
+      "title": "Subtronics",
+      "venueId": "hardrock",
+      "date": "2027-01-17",
+      "time": "11:00 AM",
+      "stage": "Seminole Hard Rock Hotel & Casino",
+      "description": "Subtronics at Seminole Hard Rock Hotel & Casino on Jan 17, 2027",
+      "url": "https://www.jambase.com/show/subtronics-seminole-hard-rock-hotel-casino-20270117"
     },
     {
       "id": "straz-2027-01-19",
@@ -6299,6 +6439,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Skipperdome",
       "description": "Doors 7:00pm, Start 8:00pm. Tickets from $22.00 via Prekindle.",
       "url": "https://www.prekindle.com/event/47338-red-wanting-blue-tampa"
+    },
+    {
+      "id": "benchmark-2027-01-30-tampa-bay-lightning-vs-n",
+      "title": "Tampa Bay Lightning vs. New York Islanders",
+      "venueId": "benchmark",
+      "date": "2027-01-30",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-new-york-islanders/"
     },
     {
       "id": "jannus-2027-01-31",
