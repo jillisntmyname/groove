@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-22T17:20:16.985Z",
+  "lastUpdated": "2026-12-23T16:57:57.354Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6459,6 +6459,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Jannus Courtyard",
       "description": "Nu-metal / hard rock veterans Nonpoint live in St. Petersburg.",
       "url": "https://www.jannuslive.com/"
+    },
+    {
+      "id": "benchmark-2027-01-31-pwhl-takeover-tour",
+      "title": "PWHL Takeover Tour",
+      "venueId": "benchmark",
+      "date": "2027-01-31",
+      "time": "1:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/pwhl-2027/"
     },
     {
       "id": "orpheum-2027-02-02",
