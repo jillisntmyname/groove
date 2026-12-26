@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-25T16:57:51.052Z",
+  "lastUpdated": "2026-12-26T15:58:50.421Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
