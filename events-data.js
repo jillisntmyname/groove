@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-26T15:58:50.421Z",
+  "lastUpdated": "2026-12-27T16:45:20.815Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6251,6 +6251,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/subtronics-seminole-hard-rock-hotel-casino-20270117"
     },
     {
+      "id": "localbreweries-2027-01-17-the-string-cheese-incide",
+      "title": "The String Cheese Incident",
+      "venueId": "jannus",
+      "date": "2027-01-17",
+      "time": "7:15 PM",
+      "stage": "Jannus Live",
+      "description": "The String Cheese Incident at Jannus Live on Jan 17, 2027",
+      "url": "https://www.jambase.com/show/the-string-cheese-incident-jannus-live-20270117"
+    },
+    {
+      "id": "localbreweries-2027-01-17-paul-thorn-clearwater-bi",
+      "title": "Paul Thorn",
+      "venueId": "capitoltheatre",
+      "date": "2027-01-17",
+      "time": "8:00 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Paul Thorn at Bilheimer Capitol Theatre on Jan 17, 2027",
+      "url": "https://www.jambase.com/show/paul-thorn-bilheimer-capitol-theatre-20270117"
+    },
+    {
       "id": "straz-2027-01-19",
       "title": "The Great Gatsby – Broadway Musical",
       "venueId": "straz",
@@ -6269,6 +6289,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Biergarten (Free • All Ages)",
       "description": "Monthly third-Tuesday jazz jam session in the Biergarten.",
       "url": "https://www.newworldtampa.com/events/chops-jam-session-4ebee58e"
+    },
+    {
+      "id": "localbreweries-2027-01-19-montana-700-tampa-zodiac",
+      "title": "Montana 700",
+      "venueId": "localbreweries",
+      "date": "2027-01-19",
+      "time": "8:00 PM",
+      "stage": "Zodiac Nightclub Tampa Bay",
+      "description": "Montana 700 at Zodiac Nightclub Tampa Bay on Jan 19, 2027",
+      "url": "https://www.jambase.com/show/montana-700-zodiac-nightclub-tampa-bay-20270119"
+    },
+    {
+      "id": "localbreweries-2027-01-19-gillian-welch-david-rawl",
+      "title": "Gillian Welch & David Rawlings",
+      "venueId": "capitoltheatre",
+      "date": "2027-01-19",
+      "time": "7:30 PM",
+      "stage": "Bilheimer Capitol Theatre",
+      "description": "Gillian Welch & David Rawlings at Bilheimer Capitol Theatre on Jan 19, 2027",
+      "url": "https://www.jambase.com/show/gillian-welch-david-rawlings-bilheimer-capitol-theatre-20270119"
     },
     {
       "id": "benchmark-2027-01-20",
@@ -6529,6 +6569,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Jannus Courtyard",
       "description": "Swamp-tronica and electro-acoustic trio Dirtwire.",
       "url": "https://www.jannuslive.com/"
+    },
+    {
+      "id": "benchmark-2027-02-04-tobymac",
+      "title": "TobyMac",
+      "venueId": "benchmark",
+      "date": "2027-02-04",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tobymac-2026/"
     },
     {
       "id": "orpheum-2027-02-05",
