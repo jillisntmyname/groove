@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-28T20:29:17.254Z",
+  "lastUpdated": "2026-12-29T17:39:08.202Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6341,6 +6341,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.eventbrite.com/e/starkill-tickets-2005946709607?aff=odwdwdspacecraft"
     },
     {
+      "id": "localbreweries-2027-01-20-smile-empty-soul-bradent",
+      "title": "Smile Empty Soul",
+      "venueId": "localbreweries",
+      "date": "2027-01-20",
+      "time": "7:00 PM",
+      "stage": "Oscura",
+      "description": "Smile Empty Soul at Oscura on Jan 20, 2027",
+      "url": "https://www.jambase.com/show/smile-empty-soul-oscura-20270120"
+    },
+    {
+      "id": "localbreweries-2027-01-20-poison-ru-n-tampa-skatep",
+      "title": "Poison Ruïn",
+      "venueId": "localbreweries",
+      "date": "2027-01-20",
+      "time": "7:30 PM",
+      "stage": "Skatepark Of Tampa (SPoT)",
+      "description": "Poison Ruïn at Skatepark Of Tampa (SPoT) on Jan 20, 2027",
+      "url": "https://www.jambase.com/show/poison-ruin-skatepark-of-tampa-spot-20270120"
+    },
+    {
       "id": "newworld-2027-01-21-all",
       "title": "Adjust The Sails x Thoughts On Bowling & We Hate Rowan (Music Hall) + Jon 'Blackdog' Ridnell (5 PM Free Biergarten)",
       "venueId": "newworld",
@@ -6599,6 +6619,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Jannus Courtyard",
       "description": "Reggae-funk hip-hop band Tropidelic live in St. Pete.",
       "url": "https://www.jannuslive.com/"
+    },
+    {
+      "id": "benchmark-2027-02-05-greta-van-fleet",
+      "title": "Greta Van Fleet",
+      "venueId": "benchmark",
+      "date": "2027-02-05",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/greta-van-fleet-2026/"
     },
     {
       "id": "orpheum-2027-02-11",
