@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-29T17:39:08.202Z",
+  "lastUpdated": "2026-12-30T20:37:29.324Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -6021,6 +6021,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/rhett-miller-safety-harbor-art-and-music-center-20270110"
     },
     {
+      "id": "localbreweries-2027-01-10-chuck-prophet-st-petersb",
+      "title": "Chuck Prophet",
+      "venueId": "localbreweries",
+      "date": "2027-01-10",
+      "time": "6:00 PM",
+      "stage": "Kerouac House",
+      "description": "Chuck Prophet at Kerouac House on Jan 10, 2027",
+      "url": "https://www.jambase.com/show/chuck-prophet-kerouac-house-20270110"
+    },
+    {
       "id": "rutheckerd-2027-01-11",
       "title": "The Doobie Brothers",
       "venueId": "rutheckerd",
@@ -6631,6 +6641,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/greta-van-fleet-2026/"
     },
     {
+      "id": "benchmark-2027-02-06-feid",
+      "title": "Feid",
+      "venueId": "benchmark",
+      "date": "2027-02-06",
+      "time": "8:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/feid-2027/"
+    },
+    {
       "id": "orpheum-2027-02-11",
       "title": "Nervosa w/ Embryonic Autopsy",
       "venueId": "orpheum",
@@ -6849,6 +6869,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Skipperdome",
       "description": "Doors 7:00pm, Start 8:00pm. Tickets from $25.00 via Prekindle.",
       "url": "https://www.prekindle.com/event/71278-southern-culture-on-the-skids-tampa"
+    },
+    {
+      "id": "skippers-2027-03-12-ghalia-volt",
+      "title": "Ghalia Volt",
+      "venueId": "skippers",
+      "date": "2027-03-12",
+      "time": "8:00 PM",
+      "stage": "Skipperdome",
+      "description": "Doors 7:00pm, Start 8:00pm. Tickets from $15.00 via Prekindle.",
+      "url": "https://www.prekindle.com/event/79862-ghalia-volt-tampa"
     },
     {
       "id": "orpheum-2027-03-13",
