@@ -1,5 +1,5 @@
 window.TAMPA_BAY_EVENTS_DATA = {
-  "lastUpdated": "2026-12-31T17:38:07.883Z",
+  "lastUpdated": "2027-01-01T17:50:41.423Z",
   "aggregators": [
     {
       "name": "Creative Loafing Tampa Bay Music Calendar",
@@ -5821,6 +5821,36 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/donna-the-buffalo-bilheimer-capitol-theatre-20270103"
     },
     {
+      "id": "fergs-2027-01-04-monday-night-football",
+      "title": "Monday Night Football",
+      "venueId": "fergs",
+      "date": "2027-01-04",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/monday-night-football/2027-01-04/"
+    },
+    {
+      "id": "fergs-2027-01-04-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2027-01-04",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2027-01-04/"
+    },
+    {
+      "id": "fergs-2027-01-05-chris-powers",
+      "title": "Chris Powers",
+      "venueId": "fergs",
+      "date": "2027-01-05",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/chris-powers/"
+    },
+    {
       "id": "jannus-2027-01-06",
       "title": "The California Honeydrops – Winter 2027 Tour",
       "venueId": "jannus",
@@ -5841,6 +5871,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.yuenglingcenter.com/event/south-florida-womens-basketball-vs-tulsa/"
     },
     {
+      "id": "fergs-2027-01-06-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2027-01-06",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2027-01-06/"
+    },
+    {
+      "id": "fergs-2027-01-06-night-markets",
+      "title": "Night Markets",
+      "venueId": "fergs",
+      "date": "2027-01-06",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/night-markets/"
+    },
+    {
       "id": "yuengling-2027-01-07-south-florida-men-8217-s",
       "title": "South Florida Men's Basketball vs. Charlotte",
       "venueId": "yuengling",
@@ -5859,6 +5909,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "First Congregational UCC",
       "description": "Twanguero at First Congregational UCC on Jan 7, 2027",
       "url": "https://www.jambase.com/show/twanguero-first-congregational-ucc-20270107"
+    },
+    {
+      "id": "fergs-2027-01-07-thursday-night-football",
+      "title": "Thursday Night Football",
+      "venueId": "fergs",
+      "date": "2027-01-07",
+      "time": "12:00 AM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/thursday-night-football/2027-01-07/"
+    },
+    {
+      "id": "fergs-2027-01-07-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2027-01-07",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2027-01-07/"
     },
     {
       "id": "newworld-2027-01-08",
@@ -5909,6 +5979,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Riverview Performing Arts Center",
       "description": "Departure – A Tribute To Journey at Riverview Performing Arts Center on Jan 8, 2027",
       "url": "https://www.jambase.com/show/departure-a-tribute-to-journey-riverview-performing-arts-center-20270108"
+    },
+    {
+      "id": "fergs-2027-01-08-big-brother",
+      "title": "Big Brother",
+      "venueId": "fergs",
+      "date": "2027-01-08",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/big-brother/"
     },
     {
       "id": "orpheum-2027-01-09",
@@ -5991,6 +6071,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/guavatron-dunedin-brewery-20270109"
     },
     {
+      "id": "fergs-2027-01-09-chris-greiner-on-tour-du",
+      "title": "Chris Greiner on Tour Duo",
+      "venueId": "fergs",
+      "date": "2027-01-09",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/chris-greiner-on-tour-duo/"
+    },
+    {
       "id": "orpheum-2027-01-10",
       "title": "Filth ('We Did It All for the Glizzy' Tour) w/ Resistor",
       "venueId": "orpheum",
@@ -6031,6 +6121,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/chuck-prophet-kerouac-house-20270110"
     },
     {
+      "id": "fergs-2027-01-10-miller-lite-challenge",
+      "title": "Miller Lite Challenge",
+      "venueId": "fergs",
+      "date": "2027-01-10",
+      "time": "12:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/miller-lite-challenge/2027-01-10/"
+    },
+    {
       "id": "rutheckerd-2027-01-11",
       "title": "The Doobie Brothers",
       "venueId": "rutheckerd",
@@ -6039,6 +6139,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Ruth Eckerd Hall",
       "description": "Rock & Roll Hall of Famers The Doobie Brothers live at Ruth Eckerd Hall.",
       "url": "https://www.rutheckerdhall.com/events"
+    },
+    {
+      "id": "fergs-2027-01-11-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2027-01-11",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2027-01-11/"
     },
     {
       "id": "localbreweries-2027-01-12-david-foster-the-hitman-",
@@ -6091,6 +6201,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/florida-bee-gees-bee-gees-tribute-venice-community-center-20270113"
     },
     {
+      "id": "fergs-2027-01-13-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2027-01-13",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2027-01-13/"
+    },
+    {
       "id": "benchmark-2027-01-14-tampa-bay-lightning-vs-v",
       "title": "Tampa Bay Lightning vs. Vegas Golden Knights",
       "venueId": "benchmark",
@@ -6099,6 +6219,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-vegas-golden-knights/"
+    },
+    {
+      "id": "fergs-2027-01-14-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2027-01-14",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2027-01-14/"
     },
     {
       "id": "ritzybor-2027-01-15",
@@ -6281,6 +6411,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/paul-thorn-bilheimer-capitol-theatre-20270117"
     },
     {
+      "id": "fergs-2027-01-18-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2027-01-18",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2027-01-18/"
+    },
+    {
       "id": "straz-2027-01-19",
       "title": "The Great Gatsby – Broadway Musical",
       "venueId": "straz",
@@ -6371,6 +6511,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.jambase.com/show/poison-ruin-skatepark-of-tampa-spot-20270120"
     },
     {
+      "id": "fergs-2027-01-20-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2027-01-20",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2027-01-20/"
+    },
+    {
       "id": "newworld-2027-01-21-all",
       "title": "Adjust The Sails x Thoughts On Bowling & We Hate Rowan (Music Hall) + Jon 'Blackdog' Ridnell (5 PM Free Biergarten)",
       "venueId": "newworld",
@@ -6379,6 +6529,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Music Hall (TicketWeb) & Biergarten (Free)",
       "description": "Free Biergarten show by Jon 'Blackdog' Ridnell (5–7 PM) + Adjust The Sails, Thoughts On Bowling, and We Hate Rowan in the Music Hall (7 PM, TicketWeb).",
       "url": "https://www.newworldtampa.com/events/adjust-the-sails-x-thoughts-on-bowling-and-we-hate-rowan"
+    },
+    {
+      "id": "fergs-2027-01-21-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2027-01-21",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2027-01-21/"
+    },
+    {
+      "id": "fergs-2027-01-21-fool-house-party-band-co",
+      "title": "Fool House Party Band Concert",
+      "venueId": "fergs",
+      "date": "2027-01-21",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/fool-house-the-fergs-pavilion-tickets/14353484&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/fool-house-party-band-concert/"
     },
     {
       "id": "ritzybor-2027-01-22",
@@ -6399,6 +6569,26 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/pbr-unleash-the-beast-2/"
+    },
+    {
+      "id": "fergs-2027-01-22-max-gain-band",
+      "title": "Max Gain Band",
+      "venueId": "fergs",
+      "date": "2027-01-22",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/max-gain-band/"
+    },
+    {
+      "id": "fergs-2027-01-22-everclear-concert",
+      "title": "Everclear Concert",
+      "venueId": "fergs",
+      "date": "2027-01-22",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/everclear-concert/"
     },
     {
       "id": "baycare-2027-01-23",
@@ -6451,6 +6641,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.prekindle.com/event/31541-james-mcmurtry-and-betty-soo-tampa"
     },
     {
+      "id": "fergs-2027-01-25-trivia",
+      "title": "Trivia",
+      "venueId": "fergs",
+      "date": "2027-01-25",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/trivia/2027-01-25/"
+    },
+    {
       "id": "benchmark-2027-01-26-tampa-bay-lightning-vs-l",
       "title": "Tampa Bay Lightning vs. Los Angeles Kings",
       "venueId": "benchmark",
@@ -6461,6 +6661,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-los-angeles-kings/"
     },
     {
+      "id": "fergs-2027-01-27-open-jam-mic-night",
+      "title": "Open Jam Mic Night",
+      "venueId": "fergs",
+      "date": "2027-01-27",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Come jam with us for open mic 7pm on Wednesdays on the Patio&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/open-jam-mic-night/2027-01-27/"
+    },
+    {
       "id": "skippers-2027-01-28-danielle-nicole",
       "title": "Danielle Nicole",
       "venueId": "skippers",
@@ -6469,6 +6679,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Skipperdome",
       "description": "Doors 7:00pm, Start 8:00pm. Tickets from $20.00 via Prekindle.",
       "url": "https://www.prekindle.com/event/18678-danielle-nicole-tampa"
+    },
+    {
+      "id": "fergs-2027-01-28-trivia-night",
+      "title": "Trivia Night",
+      "venueId": "fergs",
+      "date": "2027-01-28",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;Join us EVERY THURSDAY (unless there\\'s a Rays Home Game) at Ferg\\'s Sports Bar & Grill starting at 7:00 PM! Top 3 Teams WIN either $30, $20, or $10 in [&hellip;]&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/trivia-night/2027-01-28/"
     },
     {
       "id": "orpheum-2027-01-29",
@@ -6501,6 +6721,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "url": "https://www.prekindle.com/event/12815-silverada-tampa"
     },
     {
+      "id": "fergs-2027-01-29-second-rodeo",
+      "title": "Second Rodeo",
+      "venueId": "fergs",
+      "date": "2027-01-29",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "Live performance at Ferg's Sports Bar & Grill.",
+      "url": "https://fergssportsbar.com/event/second-rodeo/"
+    },
+    {
       "id": "skippers-2027-01-30-red-wanting-blue",
       "title": "Red Wanting Blue",
       "venueId": "skippers",
@@ -6519,6 +6749,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Benchmark International Arena",
       "description": "Live performance at Benchmark International Arena.",
       "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-new-york-islanders/"
+    },
+    {
+      "id": "fergs-2027-01-30-gene-simmons-038-lita-fo",
+      "title": "Gene Simmons &#038; Lita Ford Concert",
+      "venueId": "fergs",
+      "date": "2027-01-30",
+      "time": "7:00 PM",
+      "stage": "Ferg's Sports Bar & Grill",
+      "description": "&lt;p&gt;https://www.ticketweb.com/event/gene-simmons-band-and-lita-fergs-pavilion-tickets/14245784&lt;/p&gt;\\n",
+      "url": "https://fergssportsbar.com/event/gene-simmons-lita-ford-concert/"
     },
     {
       "id": "jannus-2027-01-31",
@@ -6679,6 +6919,16 @@ window.TAMPA_BAY_EVENTS_DATA = {
       "stage": "Music Hall (18+ • TicketWeb)",
       "description": "Indie pop band Hot Freaks live at New World Music Hall.",
       "url": "https://www.newworldtampa.com/events"
+    },
+    {
+      "id": "benchmark-2027-02-12-tampa-bay-lightning-vs-d",
+      "title": "Tampa Bay Lightning vs. Dallas Stars",
+      "venueId": "benchmark",
+      "date": "2027-02-12",
+      "time": "7:00 PM",
+      "stage": "Benchmark International Arena",
+      "description": "Live performance at Benchmark International Arena.",
+      "url": "https://www.benchmarkintlarena.com/event/tampa-bay-lightning-vs-dallas-stars/"
     },
     {
       "id": "orpheum-2027-02-13",
